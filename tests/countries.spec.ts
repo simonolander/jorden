@@ -32,3 +32,10 @@ test("every map is either a wikimedia url or an existing file in public", () => 
         .filter(svg => !svg.startsWith("/") || !existsSync(join(__dirname, "..", "public", svg)));
     expect(broken).toEqual([]);
 });
+
+test("every tag has enough countries to choose options from", () => {
+    // With fewer than 6, the game adds random countries, which are easy to rule out
+    const tags = new Set(countries.flatMap(it => it.tags));
+    const tooSmall = [...tags].filter(tag => countries.filter(it => it.tags.includes(tag)).length < 6);
+    expect(tooSmall).toEqual([]);
+});
