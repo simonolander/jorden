@@ -86,6 +86,46 @@ test("keeps score over many rounds", async ({page}) => {
     }
 });
 
+/**
+ * Plays inside the page, since clicking through every country from the outside is slow.
+ * Answers the first question wrong and the rest correctly, until the button no longer says "Again!".
+ * Returns the maps in the order they were shown.
+ */
+async function playUntilFinished(page: Page): Promise<string[]> {
+    return page.evaluate(async ({names, maxRounds}) => {
+        const buttons = () => [...document.querySelectorAll<HTMLButtonElement>(".options button")];
+        const render = () => new Promise(resolve => setTimeout(resolve));
+        const shown: string[] = [];
+        while (shown.length < maxRounds) {
+            const svg = document.querySelector("img.map")!.getAttribute("src")!;
+            const correctly = shown.length > 0;
+            shown.push(svg);
+            buttons().find(it => (it.textContent === names[svg]) === correctly)!.click();
+            await render();
+            const [again] = buttons();
+            if (again.textContent !== "Again!") break;
+            again.click();
+            await render();
+        }
+        return shown;
+    }, {names: Object.fromEntries(nameBySvg), maxRounds: countries.length + 10});
+}
+
+test("shows every country until it's guessed correctly, and can then start over", async ({page}) => {
+    const shown = await playUntilFinished(page);
+
+    // The first country was answered wrong, so it's shown once more. The others are shown only once.
+    expect(shown).toHaveLength(countries.length + 1);
+    expect(new Set(shown).size).toBe(countries.length);
+    expect(shown.slice(1)).toContain(shown[0]);
+    await expect(page.locator(".score")).toContainText(`${countries.length} out of ${countries.length + 1}`);
+
+    await page.getByRole("button", {name: "Finished! Start over?"}).click();
+    await answer(page, true);
+    await expect(page.locator(".score")).toContainText("1 out of 1");
+    await expect(page.getByRole("button", {name: "Again!"})).toBeVisible();
+});
+
 const translations = [
     {
         locale: "sv-SE",
