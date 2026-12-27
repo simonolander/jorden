@@ -8,6 +8,7 @@ interface Messages {
     correct: (country: ReactNode) => ReactNode
     incorrect: (answer: ReactNode, country: ReactNode) => ReactNode
     playAgain: string
+    startOver: string
     score: (score: number, total: number) => ReactNode
 }
 
@@ -20,6 +21,7 @@ export const messages: Record<Language, Messages> = {
         correct: country => <>{country}, nice!</>,
         incorrect: (answer, country) => <>Not {answer}, but {country}!</>,
         playAgain: "Again!",
+        startOver: "Finished! Start over?",
         score: (score, total) => <>You've answered <strong>{score} out of {total}</strong> correctly!</>,
     },
     sv: {
@@ -28,6 +30,7 @@ export const messages: Record<Language, Messages> = {
         correct: country => <>{country}, snyggt!</>,
         incorrect: (answer, country) => <>Inte {answer}, utan {country}!</>,
         playAgain: "Igen!",
+        startOver: "Klart! Börja om?",
         score: (score, total) => <>Du har svarat rätt på <strong>{score} av {total}</strong>!</>,
     },
     fr: {
@@ -36,6 +39,7 @@ export const messages: Record<Language, Messages> = {
         correct: country => <>{country}, bravo{"\u00a0"}!</>,
         incorrect: (answer, country) => <>{answer}{"\u00a0"}? Non, {country}{"\u00a0"}!</>,
         playAgain: "Encore\u00a0!",
+        startOver: "Terminé\u00a0! Recommencer\u00a0?",
         score: (score, total) => <>Bonnes réponses{"\u00a0"}: <strong>{score} sur {total}</strong></>,
     },
 }

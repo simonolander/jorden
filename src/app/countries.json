@@ -51,7 +51,9 @@
     "tags": [
       "Western Europe",
       "Europe",
-      "Island"
+      "Island",
+      "Southern Europe",
+      "Microstate"
     ],
     "author": "Natural Earth",
     "svg": "/maps/malta.svg"
@@ -65,7 +67,9 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
-      "Europe"
+      "Europe",
+      "Southern Europe",
+      "Microstate"
     ],
     "author": "Natural Earth",
     "svg": "/maps/san-marino.svg"
@@ -79,7 +83,9 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
-      "Europe"
+      "Europe",
+      "Southern Europe",
+      "Microstate"
     ],
     "author": "Natural Earth",
     "svg": "/maps/vatican-city.svg"
@@ -93,7 +99,9 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
-      "Europe"
+      "Europe",
+      "Southern Europe",
+      "Microstate"
     ],
     "author": "Natural Earth",
     "svg": "/maps/andorra.svg"
@@ -136,7 +144,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
-      "Europe"
+      "Europe",
+      "Microstate"
     ],
     "author": "Natural Earth",
     "svg": "/maps/liechtenstein.svg"
@@ -164,7 +173,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
-      "Europe"
+      "Europe",
+      "Microstate"
     ],
     "author": "Natural Earth",
     "svg": "/maps/monaco.svg"
@@ -177,8 +187,8 @@
     },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
-      "Eastern Europe",
-      "Europe"
+      "Europe",
+      "Southern Europe"
     ],
     "author": "Natural Earth",
     "svg": "/maps/greece.svg"
@@ -192,7 +202,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Europe",
-      "Europe"
+      "Europe",
+      "Southern Europe"
     ],
     "author": "Natural Earth",
     "svg": "/maps/croatia.svg"
@@ -248,7 +259,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Slovenia_(orthographic_projection)_gray_and_green_scheme_globe.svg",
     "tags": [
       "Eastern Europe",
-      "Europe"
+      "Europe",
+      "Southern Europe"
     ],
     "author": "DancingPhilosopher",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Slovenia_%28orthographic_projection%29_gray_and_green_scheme_globe.svg"
@@ -700,8 +712,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:South_Sudan_(orthographic_projection).svg",
     "tags": [
-      "Central Africa",
-      "Africa"
+      "Africa",
+      "Eastern Africa"
     ],
     "author": "Spesh531",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/6/65/South_Sudan_%28orthographic_projection%29.svg"
@@ -1052,7 +1064,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:Greenland_(orthographic_projection).svg",
     "tags": [
-      "North America"
+      "North America",
+      "Island"
     ],
     "author": "Connormah",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Greenland_%28orthographic_projection%29.svg"
@@ -1104,7 +1117,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:Guatemala_(orthographic_projection).svg",
     "tags": [
-      "Central America"
+      "Central America",
+      "North America"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/7/70/Guatemala_%28orthographic_projection%29.svg"
@@ -1117,7 +1131,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:Orthographic_Map_of_El_Salvador.svg",
     "tags": [
-      "Central America"
+      "Central America",
+      "North America"
     ],
     "author": "AngelChavezCo",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/0/06/Orthographic_Map_of_El_Salvador.svg"
@@ -1130,7 +1145,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:Honduras_(orthographic_projection).svg",
     "tags": [
-      "Central America"
+      "Central America",
+      "North America"
     ],
     "author": "Ssolbergj",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Honduras_%28orthographic_projection%29.svg"
@@ -1143,7 +1159,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:Nicaragua_(orthographic_projection).svg",
     "tags": [
-      "Central America"
+      "Central America",
+      "North America"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/3/38/Nicaragua_%28orthographic_projection%29.svg"
@@ -1156,7 +1173,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:Costa_Rica_(orthographic_projection).svg",
     "tags": [
-      "Central America"
+      "Central America",
+      "North America"
     ],
     "author": "Keepscases",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Costa_Rica_%28orthographic_projection%29.svg"
@@ -1169,7 +1187,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:Panama_(orthographic_projection).svg",
     "tags": [
-      "Central America"
+      "Central America",
+      "North America"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Panama_%28orthographic_projection%29.svg"
@@ -1182,7 +1201,8 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:BLZ_orthographic.svg",
     "tags": [
-      "Central America"
+      "Central America",
+      "North America"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/4/43/BLZ_orthographic.svg"
@@ -1196,7 +1216,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_(orthographic_projection).svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "L'Américain",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Trinidad_and_Tobago_%28orthographic_projection%29.svg"
@@ -1210,7 +1231,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Cuba_(orthographic_projection).svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Connormah",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/0/01/Cuba_%28orthographic_projection%29.svg"
@@ -1224,7 +1246,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Dominican_Republic_(orthographic_projection).svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "L'Américain",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/9/95/Dominican_Republic_%28orthographic_projection%29.svg"
@@ -1238,7 +1261,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Haiti_(orthographic_projection).svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Connormah",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Haiti_%28orthographic_projection%29.svg"
@@ -1252,7 +1276,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Jamaica_(orthographic_projection).svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Connormah",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Jamaica_%28orthographic_projection%29.svg"
@@ -1266,7 +1291,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:ATG_orthographic.svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/2/21/ATG_orthographic.svg"
@@ -1280,7 +1306,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Natural Earth",
     "svg": "/maps/bahamas.svg"
@@ -1294,7 +1321,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:BRB_orthographic.svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/a/a1/BRB_orthographic.svg"
@@ -1308,7 +1336,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Natural Earth",
     "svg": "/maps/dominica.svg"
@@ -1322,7 +1351,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Natural Earth",
     "svg": "/maps/grenada.svg"
@@ -1336,7 +1366,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:KNA_orthographic.svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/5/5d/KNA_orthographic.svg"
@@ -1350,7 +1381,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Natural Earth",
     "svg": "/maps/saint-lucia.svg"
@@ -1364,7 +1396,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:VCT_orthographic.svg",
     "tags": [
       "North America",
-      "Island"
+      "Island",
+      "Caribbean"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/7/70/VCT_orthographic.svg"
@@ -1427,12 +1460,12 @@
       "sv": "Colombia",
       "fr": "Colombie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:COL_orthographic.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Colombia_(orthographic_projection).svg",
     "tags": [
       "South America"
     ],
     "author": "Addicted04",
-    "svg": "https://upload.wikimedia.org/wikipedia/commons/6/6f/COL_orthographic.svg"
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Colombia_%28orthographic_projection%29.svg"
   },
   {
     "name": "Ecuador",
@@ -1633,8 +1666,7 @@
     "page": "https://commons.wikimedia.org/wiki/File:Kazakhstan_(orthographic_projection).svg",
     "tags": [
       "Central Asia",
-      "Asia",
-      "Western Asia"
+      "Asia"
     ],
     "author": "Turkish Flame",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kazakhstan_%28orthographic_projection%29.svg"
@@ -1862,7 +1894,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Afghanistan_(orthographic_projection).svg",
     "tags": [
       "South Asia",
-      "Asia"
+      "Asia",
+      "Central Asia"
     ],
     "author": "Shahid Parvez",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/1/19/Afghanistan_%28orthographic_projection%29.svg"
@@ -1977,7 +2010,8 @@
     "tags": [
       "Western Asia",
       "Asia",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Europe"
     ],
     "author": "Giorgi Balakhadze",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Georgia_%28orthographic--projection%29.svg"
@@ -1992,7 +2026,8 @@
     "tags": [
       "Western Asia",
       "Asia",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Europe"
     ],
     "author": "kentronhayastan, Ssolbergj",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/9/96/Armenia_%28orthographic_projection%29.svg"
@@ -2007,7 +2042,8 @@
     "tags": [
       "Western Asia",
       "Asia",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Europe"
     ],
     "author": "Hogweard",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/7/75/Azerbaijan_orthographic_projection.svg"
@@ -2134,7 +2170,8 @@
     "tags": [
       "Western Asia",
       "Asia",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Europe"
     ],
     "author": "theEmirr",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Turkey_%28orthographic_projection%29.svg"
@@ -2162,7 +2199,10 @@
     "page": "https://commons.wikimedia.org/wiki/File:Island_of_Cyprus_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Island"
+      "Island",
+      "Western Asia",
+      "Asia",
+      "Southern Europe"
     ],
     "author": "Rob984",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/1/19/Island_of_Cyprus_%28orthographic_projection%29.svg"
@@ -2176,7 +2216,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Albania_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Southern Europe"
     ],
     "author": "Marcos Elias de Oliveira Júnior",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Albania_%28orthographic_projection%29.svg"
@@ -2218,7 +2259,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Southern Europe"
     ],
     "author": "Marcos Elias de Oliveira Júnior",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bosnia_and_Herzegovina_%28orthographic_projection%29.svg"
@@ -2331,7 +2373,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Italy_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Western Europe"
+      "Western Europe",
+      "Southern Europe"
     ],
     "author": "Neq00",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Italy_%28orthographic_projection%29.svg"
@@ -2416,7 +2459,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Kosovo_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Southern Europe"
     ],
     "author": "Matankic",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kosovo_%28orthographic_projection%29.svg"
@@ -2430,7 +2474,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:North_Macedonia_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Southern Europe"
     ],
     "author": "MacedonianBoy",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/0/0a/North_Macedonia_%28orthographic_projection%29.svg"
@@ -2444,7 +2489,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Montenegro_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Southern Europe"
     ],
     "author": "Marcos Elias de Oliveira Júnior",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/3/38/Montenegro_%28orthographic_projection%29.svg"
@@ -2500,7 +2546,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Portugal_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Western Europe"
+      "Western Europe",
+      "Southern Europe"
     ],
     "author": "Queix",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Portugal_%28orthographic_projection%29.svg"
@@ -2527,9 +2574,9 @@
     },
     "page": "https://commons.wikimedia.org/wiki/File:Russian_Federation_(orthographic_projection)_-_Crimea_disputed.svg",
     "tags": [
-      "Northern Asia",
       "Asia",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Europe"
     ],
     "author": "UnixBased",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Russian_Federation_%28orthographic_projection%29_-_Crimea_disputed.svg"
@@ -2543,7 +2590,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Serbia_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Eastern Europe"
+      "Eastern Europe",
+      "Southern Europe"
     ],
     "author": "Милан Јелисавчић",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Serbia_%28orthographic_projection%29.svg"
@@ -2557,7 +2605,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Spain_(orthographic_projection).svg",
     "tags": [
       "Europe",
-      "Western Europe"
+      "Western Europe",
+      "Southern Europe"
     ],
     "author": "L'Américain",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/8/81/Spain_%28orthographic_projection%29.svg"
@@ -2628,7 +2677,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Fiji_(orthographic_projection).svg",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Gringer",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Fiji_%28orthographic_projection%29.svg"
@@ -2656,7 +2706,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Papua_New_Guinea_(orthographic_projection).svg",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Zuanzuanfuwa",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/7/79/Papua_New_Guinea_%28orthographic_projection%29.svg"
@@ -2670,7 +2721,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/kiribati.svg"
@@ -2684,7 +2736,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/marshall-islands.svg"
@@ -2698,7 +2751,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/micronesia.svg"
@@ -2712,7 +2766,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:NRU_orthographic.svg",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Addicted04",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/2/21/NRU_orthographic.svg"
@@ -2726,7 +2781,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/palau.svg"
@@ -2740,7 +2796,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/samoa.svg"
@@ -2754,7 +2811,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/solomon-islands.svg"
@@ -2768,7 +2826,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/tonga.svg"
@@ -2782,7 +2841,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/tuvalu.svg"
@@ -2796,7 +2856,8 @@
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
-      "Island"
+      "Island",
+      "Pacific Islands"
     ],
     "author": "Natural Earth",
     "svg": "/maps/vanuatu.svg"
@@ -2823,7 +2884,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Puerto_Rico_(orthographic_projection).svg",
     "tags": [
       "Island",
-      "Central America"
+      "North America",
+      "Caribbean"
     ],
     "author": "Milenioscuro",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Puerto_Rico_%28orthographic_projection%29.svg"

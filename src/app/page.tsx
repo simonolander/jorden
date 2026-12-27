@@ -7,7 +7,6 @@ import {useEffect, useState} from "react";
 
 const buildDate = new Date(buildInfo.buildTime).toLocaleDateString("sv-SE")
 const buildDateTime = new Date(buildInfo.buildTime).toLocaleString("sv-SE")
-const countryNameIndexMap = new Map(countries.map((country, index) => [country.name, index]))
 
 interface Country {
     name: string // In English, also identifies the country
@@ -32,32 +31,15 @@ function getCountryName(country: Country, language: Language): string {
     return language === "en" ? country.name : country.names[language]
 }
 
+/** Chooses among the countries that haven't been guessed correctly yet. There must be at least one. */
 function chooseRandomCountry(history: History): Country {
-    const numberOfCorrectGuesses = countries.map(_ => 0)
-    for (const answeredQuestion of history) {
-        if (answeredQuestion.question.country.name === answeredQuestion.answer.name) {
-            const index = countryNameIndexMap.get(answeredQuestion.question.country.name)!!
-            numberOfCorrectGuesses[index] += 1
-        }
-    }
-
-    const weights = numberOfCorrectGuesses.map(it => Math.pow(0.5, it))
-    const totalWeight = weights.reduce((sum, weight) => sum + weight, 0);
-    const probabilities = weights.map(it => it / totalWeight)
-
-    const randomValue = Math.random()
-    let accumulatedProbability = 0
-    let chosenIndex = 0
-    for (let index = 0; index < probabilities.length; index++) {
-        const probability = probabilities[index]
-        accumulatedProbability += probability
-        if (accumulatedProbability >= randomValue) {
-            chosenIndex = index
-            break
-        }
-    }
-
-    return countries[chosenIndex]
+    const guessedCountries = new Set(
+        history
+            .filter(it => it.answer.name === it.question.country.name)
+            .map(it => it.answer.name)
+    )
+    const remainingCountries = countries.filter(it => !guessedCountries.has(it.name))
+    return remainingCountries[Math.floor(Math.random() * remainingCountries.length)]
 }
 
 function shuffle<T>(array: T[]) {
@@ -115,6 +97,7 @@ function Game({language}: {language: Language}) {
     const [loading, setLoading] = useState(true)
     const [answer, setAnswer] = useState<Country>()
     const {country, options} = question
+    const finished = score === countries.length // Every country is guessed correctly at most once
     const correctCountryName = <span className="correct-country-name">{getCountryName(country, language)}</span>
 
     const submitAnswer = (answer: Country) => {
@@ -127,7 +110,13 @@ function Game({language}: {language: Language}) {
     }
 
     const onNewGameClick = function () {
-        const nextQuestion = createRandomQuestion(history);
+        const nextHistory = finished ? [] : history
+        const nextQuestion = createRandomQuestion(nextHistory);
+        if (finished) {
+            setHistory(nextHistory)
+            setScore(0)
+            setTotal(0)
+        }
         setQuestion(nextQuestion)
         setAnswer(undefined)
         setLoading(nextQuestion.country.name !== question.country.name)
@@ -162,7 +151,7 @@ function Game({language}: {language: Language}) {
                                             </p>
                                         )
                                 }
-                                <button className="new-game" onClick={() => onNewGameClick()} autoFocus>{text.playAgain}</button>
+                                <button className="new-game" onClick={() => onNewGameClick()} autoFocus>{finished ? text.startOver : text.playAgain}</button>
                                 <p className="score">{text.score(score, total)}</p>
                             </>
                         )
