@@ -3,7 +3,7 @@ import countries from "../src/app/countries.json";
 
 const nameBySvg = new Map(countries.map(it => [it.svg, it.name]));
 
-const map = (page: Page) => page.getByAltText("A map with a region highlighted in green");
+const map = (page: Page) => page.locator("img.map");
 const options = (page: Page) => page.locator(".options button");
 
 async function currentCountry(page: Page): Promise<string> {
@@ -23,10 +23,6 @@ async function answer(page: Page, correctly: boolean): Promise<{country: string,
     await page.getByRole("button", {name: guess, exact: true}).click();
     return {country, guess};
 }
-
-// The first question is chosen at random both at build time and in the browser, so React reports a
-// hydration mismatch (#418) and re-renders. Remove this once that is fixed.
-const isKnownError = (message: string) => message.includes("Minified React error #418");
 
 let errors: string[];
 
@@ -49,10 +45,11 @@ test.beforeEach(async ({page}) => {
 });
 
 test.afterEach(() => {
-    expect(errors.filter(it => !isKnownError(it))).toEqual([]);
+    expect(errors).toEqual([]);
 });
 
 test("shows a map that has loaded", async ({page}) => {
+    await expect(map(page)).toHaveAttribute("alt", "A map with a region highlighted in green");
     await expect(page).toHaveTitle("Jorden");
     await expect(map(page)).toBeVisible();
     expect(await map(page).evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
@@ -87,4 +84,70 @@ test("keeps score over many rounds", async ({page}) => {
         await again.click();
         await expect(map(page)).not.toHaveClass(/loading/);
     }
+});
+
+const translations = [
+    {
+        locale: "sv-SE",
+        lang: "sv",
+        alt: "En karta med ett område markerat i grönt",
+        correct: (country: string) => `${country}, snyggt!`,
+        incorrect: (guess: string, country: string) => `Inte ${guess}, utan ${country}!`,
+        score: "1 av 2",
+        again: "Igen!",
+    },
+    {
+        locale: "fr-CA",
+        lang: "fr",
+        alt: "Une carte avec une région colorée en vert",
+        correct: (country: string) => `${country}, bravo !`,
+        incorrect: (guess: string, country: string) => `${guess} ? Non, ${country} !`,
+        score: "1 sur 2",
+        again: "Encore !",
+    },
+] as const;
+
+for (const {locale, lang, alt, correct, incorrect, score, again} of translations) {
+    test.describe(locale, () => {
+        test.use({locale});
+
+        test("the game is translated", async ({page}) => {
+            const translate = (name: string) => countries.find(it => it.name === name)!.names[lang];
+            await expect(page.locator("html")).toHaveAttribute("lang", lang);
+            await expect(map(page)).toHaveAttribute("alt", alt);
+
+            const country = translate(await currentCountry(page));
+            await options(page).getByText(country, {exact: true}).click();
+            await expect(page.locator(".success-message")).toHaveText(correct(country));
+            await page.getByRole("button", {name: again}).click();
+            await expect(options(page)).toHaveCount(4);
+
+            const nextCountry = translate(await currentCountry(page));
+            const names = await options(page).allTextContents();
+            expect(names).toContain(nextCountry);
+            expect(countries.map(it => it.names[lang])).toEqual(expect.arrayContaining(names));
+            const guess = names.find(it => it !== nextCountry)!;
+            await options(page).getByText(guess, {exact: true}).click();
+            await expect(page.locator(".error-message")).toHaveText(incorrect(guess, nextCountry));
+            await expect(page.locator(".score")).toContainText(score);
+        });
+    });
+}
+
+test.describe("de-DE", () => {
+    test.use({locale: "de-DE"});
+
+    test("an unsupported language falls back to English", async ({page}) => {
+        await expect(page.locator("html")).toHaveAttribute("lang", "en");
+        await answer(page, true);
+        await expect(page.getByRole("button", {name: "Again!"})).toBeVisible();
+    });
+});
+
+test("uses the first preferred language that is supported", async ({page}) => {
+    await page.addInitScript(() => {
+        Object.defineProperty(navigator, "languages", {get: () => ["de-DE", "sv", "fr", "en"]});
+    });
+    await page.reload();
+    await expect(page.locator("html")).toHaveAttribute("lang", "sv");
 });

@@ -9,6 +9,13 @@ test("country names are unique", () => {
     expect(duplicates(countries.map(it => it.name))).toEqual([]);
 });
 
+for (const language of ["sv", "fr"] as const) {
+    test(`every country has a unique name in ${language}`, () => {
+        expect(countries.filter(it => !it.names[language]?.trim())).toEqual([]);
+        expect(duplicates(countries.map(it => it.names[language]))).toEqual([]);
+    });
+}
+
 test("maps are unique", () => {
     expect(duplicates(countries.map(it => it.svg))).toEqual([]);
 });
