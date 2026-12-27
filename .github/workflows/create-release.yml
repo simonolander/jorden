@@ -41,7 +41,7 @@ jobs:
       run: npm run build
 
     - name: Upload bundle to S3
-      uses: jakejarvis/s3-sync-action@v0.5.0
+      uses: jakejarvis/s3-sync-action@v0.5.1
       with:
         args: --delete --storage-class=REDUCED_REDUNDANCY
       env:
