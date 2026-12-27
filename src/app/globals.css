@@ -38,6 +38,7 @@ body {
 
 .container {
     display: flex;
+    min-width: 0;
     gap: 32px;
     max-width: 1200px;
     /*overflow: hidden;*/
@@ -66,6 +67,7 @@ body {
 
 .map {
     object-fit: contain;
+    min-width: 0; /* Shrink to make room for the options, instead of overflowing the screen */
     filter: drop-shadow(0 0 12px var(--shadow-color));
 
     @media (orientation: portrait) {
@@ -99,6 +101,7 @@ body {
 
     @media (orientation: landscape) {
         width: calc(max(330px, 30vw));
+        flex-shrink: 0;
     }
 }
 
