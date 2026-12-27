@@ -1161,7 +1161,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Kazakhstan_(orthographic_projection).svg",
     "tags": [
       "Central Asia",
-      "Asia"
+      "Asia",
+      "Western Asia"
     ],
     "author": "Turkish Flame",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kazakhstan_%28orthographic_projection%29.svg"
@@ -1421,7 +1422,7 @@
       "Asia",
       "Eastern Europe"
     ],
-    "author": "Ssolbergj",
+    "author": "kentronhayastan, Ssolbergj",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/9/96/Armenia_%28orthographic_projection%29.svg"
   },
   {
@@ -1557,16 +1558,6 @@
     "svg": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Albania_%28orthographic_projection%29.svg"
   },
   {
-    "name": "Armenia",
-    "page": "https://commons.wikimedia.org/wiki/File:Armenia_(orthographic_projection).svg",
-    "tags": [
-      "Western Asia",
-      "Asia"
-    ],
-    "author": "kentronhayastan",
-    "svg": "https://upload.wikimedia.org/wikipedia/commons/9/96/Armenia_%28orthographic_projection%29.svg"
-  },
-  {
     "name": "Belarus",
     "page": "https://commons.wikimedia.org/wiki/File:Belarus_(orthographic_projection).svg",
     "tags": [
@@ -1647,16 +1638,6 @@
     "svg": "https://upload.wikimedia.org/wikipedia/commons/e/e1/France_%28orthographic_projection%29.svg"
   },
   {
-    "name": "Georgia",
-    "page": "https://commons.wikimedia.org/wiki/File:Georgia_(orthographic--projection).svg",
-    "tags": [
-      "Western Asia",
-      "Asia"
-    ],
-    "author": "Giorgi Balakhadze",
-    "svg": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Georgia_%28orthographic--projection%29.svg"
-  },
-  {
     "name": "Germany",
     "page": "https://commons.wikimedia.org/wiki/File:Germany_(orthographic_projection).svg",
     "tags": [
@@ -1686,16 +1667,6 @@
     ],
     "author": "Neq00",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Italy_%28orthographic_projection%29.svg"
-  },
-  {
-    "name": "Kazakhstan",
-    "page": "https://commons.wikimedia.org/wiki/File:Kazakhstan_(orthographic_projection).svg",
-    "tags": [
-      "Western Asia",
-      "Asia"
-    ],
-    "author": "Turkish Flame",
-    "svg": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kazakhstan_%28orthographic_projection%29.svg"
   },
   {
     "name": "Bahrain",
@@ -2038,15 +2009,6 @@
     ],
     "author": "Heraldry",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antarctica_%28orthographic_projection%29.svg"
-  },
-  {
-    "name": "French Guiana",
-    "page": "https://commons.wikimedia.org/wiki/File:French_Guiana_(orthographic_projection).svg",
-    "tags": [
-      "South America"
-    ],
-    "author": "L'Américain",
-    "svg": "https://upload.wikimedia.org/wikipedia/commons/8/89/French_Guiana_%28orthographic_projection%29.svg"
   },
   {
     "name": "Puerto Rico",
