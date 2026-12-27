@@ -6,11 +6,10 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
     "test": "playwright test"
   },
   "dependencies": {
-    "next": "15.3.2",
+    "next": "16.5.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
