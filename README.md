@@ -55,5 +55,6 @@ The maps used in this project are sourced from:
 
 - [Wikimedia Commons Grey-green orthographic projections maps](https://commons.wikimedia.org/wiki/Grey%E2%80%93green_orthographic_projections_maps)
 - [Observable HQ Draggable SVG World Map](https://observablehq.com/@mikima/draggable-svg-world-map)
+- The maps in [public/maps](public/maps), drawn in the same style from public domain [Natural Earth](https://www.naturalearthdata.com/) data
 
 Each map is credited to its individual author as specified in the Wikimedia Commons pages. The full list of authors can be found in the project's `src/app/countries.json` file.

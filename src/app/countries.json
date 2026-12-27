@@ -1,5 +1,197 @@
 [
   {
+    "name": "Estonia",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Northern Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/estonia.svg"
+  },
+  {
+    "name": "Latvia",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Northern Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/latvia.svg"
+  },
+  {
+    "name": "Lithuania",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Northern Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/lithuania.svg"
+  },
+  {
+    "name": "Malta",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Europe",
+      "Europe",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/malta.svg"
+  },
+  {
+    "name": "San Marino",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/san-marino.svg"
+  },
+  {
+    "name": "Vatican City",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/vatican-city.svg"
+  },
+  {
+    "name": "Andorra",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/andorra.svg"
+  },
+  {
+    "name": "Austria",
+    "page": "https://commons.wikimedia.org/wiki/File:Austria_(orthographic_projection).svg",
+    "tags": [
+      "Western Europe",
+      "Europe"
+    ],
+    "author": "NordNordWest",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Austria_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Ireland",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Europe",
+      "Europe",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/ireland.svg"
+  },
+  {
+    "name": "Liechtenstein",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/liechtenstein.svg"
+  },
+  {
+    "name": "Luxembourg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/luxembourg.svg"
+  },
+  {
+    "name": "Monaco",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/monaco.svg"
+  },
+  {
+    "name": "Greece",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Eastern Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/greece.svg"
+  },
+  {
+    "name": "Croatia",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Eastern Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/croatia.svg"
+  },
+  {
+    "name": "Hungary",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Eastern Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/hungary.svg"
+  },
+  {
+    "name": "Moldova",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Eastern Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/moldova.svg"
+  },
+  {
+    "name": "Slovakia",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Eastern Europe",
+      "Europe"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/slovakia.svg"
+  },
+  {
+    "name": "Slovenia",
+    "page": "https://commons.wikimedia.org/wiki/File:Slovenia_(orthographic_projection)_gray_and_green_scheme_globe.svg",
+    "tags": [
+      "Eastern Europe",
+      "Europe"
+    ],
+    "author": "DancingPhilosopher",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Slovenia_%28orthographic_projection%29_gray_and_green_scheme_globe.svg"
+  },
+  {
+    "name": "Ukraine",
+    "page": "https://commons.wikimedia.org/wiki/File:Ukraine_(orthographic_projection).svg",
+    "tags": [
+      "Eastern Europe",
+      "Europe"
+    ],
+    "author": "M.Bitton",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ukraine_%28orthographic_projection%29.svg"
+  },
+  {
     "name": "Burundi",
     "page": "https://commons.wikimedia.org/wiki/File:Burundi_(orthographic_projection).svg",
     "tags": [
@@ -144,6 +336,27 @@
     "svg": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Uganda_%28orthographic_projection%29.svg"
   },
   {
+    "name": "Rwanda",
+    "page": "https://commons.wikimedia.org/wiki/File:Rwanda_(orthographic_projection).svg",
+    "tags": [
+      "Eastern Africa",
+      "Africa"
+    ],
+    "author": "M.Bitton",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Rwanda_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Seychelles",
+    "page": "https://commons.wikimedia.org/wiki/File:Seychelles_(orthographic_projection).svg",
+    "tags": [
+      "Eastern Africa",
+      "Africa",
+      "Island"
+    ],
+    "author": "M.Bitton",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Seychelles_%28orthographic_projection%29.svg"
+  },
+  {
     "name": "Lesotho",
     "page": "https://commons.wikimedia.org/wiki/File:Lesotho_(orthographic_projection).svg",
     "tags": [
@@ -182,6 +395,36 @@
     ],
     "author": "L'Américain",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/5/50/Zimbabwe_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Botswana",
+    "page": "https://commons.wikimedia.org/wiki/File:Botswana_(orthographic_projection).svg",
+    "tags": [
+      "Southern Africa",
+      "Africa"
+    ],
+    "author": "L'Américain",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/9/95/Botswana_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Namibia",
+    "page": "https://commons.wikimedia.org/wiki/File:Namibia_(orthographic_projection).svg",
+    "tags": [
+      "Southern Africa",
+      "Africa"
+    ],
+    "author": "Marcos Elias de Oliveira Júnior",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Namibia_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Eswatini",
+    "page": "https://commons.wikimedia.org/wiki/File:Eswatini_(orthographic_projection).svg",
+    "tags": [
+      "Southern Africa",
+      "Africa"
+    ],
+    "author": "M.Bitton",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/2/21/Eswatini_%28orthographic_projection%29.svg"
   },
   {
     "name": "Angola",
@@ -262,6 +505,27 @@
     ],
     "author": "Spesh531",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/6/65/South_Sudan_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Equatorial Guinea",
+    "page": "https://commons.wikimedia.org/wiki/File:Equatorial_Guinea_(orthographic_projection).svg",
+    "tags": [
+      "Central Africa",
+      "Africa"
+    ],
+    "author": "M.Bitton",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Equatorial_Guinea_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "São Tomé and Príncipe",
+    "page": "https://commons.wikimedia.org/wiki/File:São_Tomé_and_Príncipe_(orthographic_projection).svg",
+    "tags": [
+      "Central Africa",
+      "Africa",
+      "Island"
+    ],
+    "author": "M.Bitton",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/b/b3/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe_%28orthographic_projection%29.svg"
   },
   {
     "name": "Algeria",
@@ -465,6 +729,26 @@
     "svg": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sierra_Leone_%28orthographic_projection%29.svg"
   },
   {
+    "name": "Guinea-Bissau",
+    "page": "https://commons.wikimedia.org/wiki/File:Guinea-Bissau_(orthographic_projection).svg",
+    "tags": [
+      "Western Africa",
+      "Africa"
+    ],
+    "author": "M.Bitton",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Guinea-Bissau_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Togo",
+    "page": "https://commons.wikimedia.org/wiki/File:Togo_(orthographic_projection).svg",
+    "tags": [
+      "Western Africa",
+      "Africa"
+    ],
+    "author": "M.Bitton",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Togo_%28orthographic_projection%29.svg"
+  },
+  {
     "name": "Greenland",
     "page": "https://commons.wikimedia.org/wiki/File:Greenland_(orthographic_projection).svg",
     "tags": [
@@ -555,6 +839,15 @@
     "svg": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Panama_%28orthographic_projection%29.svg"
   },
   {
+    "name": "Belize",
+    "page": "https://commons.wikimedia.org/wiki/File:BLZ_orthographic.svg",
+    "tags": [
+      "Central America"
+    ],
+    "author": "Addicted04",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/4/43/BLZ_orthographic.svg"
+  },
+  {
     "name": "Trinidad and Tobago",
     "page": "https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_(orthographic_projection).svg",
     "tags": [
@@ -603,6 +896,86 @@
     ],
     "author": "Connormah",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Jamaica_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "page": "https://commons.wikimedia.org/wiki/File:ATG_orthographic.svg",
+    "tags": [
+      "North America",
+      "Island"
+    ],
+    "author": "Addicted04",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/2/21/ATG_orthographic.svg"
+  },
+  {
+    "name": "Bahamas",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "North America",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/bahamas.svg"
+  },
+  {
+    "name": "Barbados",
+    "page": "https://commons.wikimedia.org/wiki/File:BRB_orthographic.svg",
+    "tags": [
+      "North America",
+      "Island"
+    ],
+    "author": "Addicted04",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/a/a1/BRB_orthographic.svg"
+  },
+  {
+    "name": "Dominica",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "North America",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/dominica.svg"
+  },
+  {
+    "name": "Grenada",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "North America",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/grenada.svg"
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "page": "https://commons.wikimedia.org/wiki/File:KNA_orthographic.svg",
+    "tags": [
+      "North America",
+      "Island"
+    ],
+    "author": "Addicted04",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/5/5d/KNA_orthographic.svg"
+  },
+  {
+    "name": "Saint Lucia",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "North America",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/saint-lucia.svg"
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "page": "https://commons.wikimedia.org/wiki/File:VCT_orthographic.svg",
+    "tags": [
+      "North America",
+      "Island"
+    ],
+    "author": "Addicted04",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/7/70/VCT_orthographic.svg"
   },
   {
     "name": "Argentina",
@@ -824,6 +1197,16 @@
     "svg": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD_%D0%BD%D0%B0_%D0%B3%D0%BB%D0%BE%D0%B1%D1%83%D1%81%D0%B5.svg"
   },
   {
+    "name": "Turkmenistan",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkmenistan_(orthographic_projection).svg",
+    "tags": [
+      "Central Asia",
+      "Asia"
+    ],
+    "author": "JohnGold6000",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Turkmenistan_%28orthographic_projection%29.svg"
+  },
+  {
     "name": "Indonesia",
     "page": "https://commons.wikimedia.org/wiki/File:Indonesia_(orthographic_projection).svg",
     "tags": [
@@ -864,6 +1247,78 @@
     ],
     "author": "Zuanzuanfuwa",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Thailand_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Brunei",
+    "page": "https://commons.wikimedia.org/wiki/File:Brunei_(orthographic_projection).svg",
+    "tags": [
+      "Southeast Asia",
+      "Asia"
+    ],
+    "author": "JustJamesHere",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Brunei_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Cambodia",
+    "page": "https://commons.wikimedia.org/wiki/File:Cambodia_(orthographic_projection).svg",
+    "tags": [
+      "Southeast Asia",
+      "Asia"
+    ],
+    "author": "CiteMeToSleep",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/4/47/Cambodia_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Laos",
+    "page": "https://commons.wikimedia.org/wiki/File:Laos_(orthographic_projection).svg",
+    "tags": [
+      "Southeast Asia",
+      "Asia"
+    ],
+    "author": "Svenskbygderna",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Laos_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Myanmar",
+    "page": "https://commons.wikimedia.org/wiki/File:Myanmar_(orthographic_projection).svg",
+    "tags": [
+      "Southeast Asia",
+      "Asia"
+    ],
+    "author": "Valegos Mangenuit",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Myanmar_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Singapore",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Southeast Asia",
+      "Asia",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/singapore.svg"
+  },
+  {
+    "name": "Timor-Leste",
+    "page": "https://commons.wikimedia.org/wiki/File:Timor_Leste_(orthographic_projection).svg",
+    "tags": [
+      "Southeast Asia",
+      "Asia",
+      "Island"
+    ],
+    "author": "Alvaro1984 18",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Timor_Leste_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Vietnam",
+    "page": "https://commons.wikimedia.org/wiki/File:Vietnam_(orthographic_projection).svg",
+    "tags": [
+      "Southeast Asia",
+      "Asia"
+    ],
+    "author": "Anewplayer",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/2/28/Vietnam_%28orthographic_projection%29.svg"
   },
   {
     "name": "Afghanistan",
@@ -1243,6 +1698,57 @@
     "svg": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kazakhstan_%28orthographic_projection%29.svg"
   },
   {
+    "name": "Bahrain",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Western Asia",
+      "Asia",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/bahrain.svg"
+  },
+  {
+    "name": "Kuwait",
+    "page": "https://commons.wikimedia.org/wiki/File:KWT_orthographic.svg",
+    "tags": [
+      "Western Asia",
+      "Asia"
+    ],
+    "author": "Addicted04",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/4/41/KWT_orthographic.svg"
+  },
+  {
+    "name": "Oman",
+    "page": "https://commons.wikimedia.org/wiki/File:Oman_(orthographic_projection).svg",
+    "tags": [
+      "Western Asia",
+      "Asia"
+    ],
+    "author": "L'Américain",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Oman_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Qatar",
+    "page": "https://commons.wikimedia.org/wiki/File:QAT_orthographic.svg",
+    "tags": [
+      "Western Asia",
+      "Asia"
+    ],
+    "author": "Addicted04",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/d/d4/QAT_orthographic.svg"
+  },
+  {
+    "name": "Yemen",
+    "page": "https://commons.wikimedia.org/wiki/File:Yemen_(orthographic_projection).svg",
+    "tags": [
+      "Western Asia",
+      "Asia"
+    ],
+    "author": "L'Américain",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Yemen_%28orthographic_projection%29.svg"
+  },
+  {
     "name": "Kosovo",
     "page": "https://commons.wikimedia.org/wiki/File:Kosovo_(orthographic_projection).svg",
     "tags": [
@@ -1423,6 +1929,106 @@
     ],
     "author": "Zuanzuanfuwa",
     "svg": "https://upload.wikimedia.org/wikipedia/commons/7/79/Papua_New_Guinea_%28orthographic_projection%29.svg"
+  },
+  {
+    "name": "Kiribati",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/kiribati.svg"
+  },
+  {
+    "name": "Marshall Islands",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/marshall-islands.svg"
+  },
+  {
+    "name": "Micronesia",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/micronesia.svg"
+  },
+  {
+    "name": "Nauru",
+    "page": "https://commons.wikimedia.org/wiki/File:NRU_orthographic.svg",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Addicted04",
+    "svg": "https://upload.wikimedia.org/wikipedia/commons/2/21/NRU_orthographic.svg"
+  },
+  {
+    "name": "Palau",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/palau.svg"
+  },
+  {
+    "name": "Samoa",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/samoa.svg"
+  },
+  {
+    "name": "Solomon Islands",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/solomon-islands.svg"
+  },
+  {
+    "name": "Tonga",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/tonga.svg"
+  },
+  {
+    "name": "Tuvalu",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/tuvalu.svg"
+  },
+  {
+    "name": "Vanuatu",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "tags": [
+      "Oceania",
+      "Island"
+    ],
+    "author": "Natural Earth",
+    "svg": "/maps/vanuatu.svg"
   },
   {
     "name": "Antarctica",
