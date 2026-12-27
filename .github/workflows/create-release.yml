@@ -5,15 +5,27 @@ on:
 
 name: Create Release
 
+permissions:
+  contents: read
+
+# Never let two deploys sync to the bucket at the same time
+concurrency:
+  group: release
+
 jobs:
+  test:
+    name: Test
+    uses: ./.github/workflows/test.yml
+
   build:
     name: Create Release
+    needs: test
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-node@v4
+    - uses: actions/checkout@v7
+    - uses: actions/setup-node@v7
       with:
-        node-version: '20'
+        node-version: '24'
         cache: npm
 
     - run: npm ci

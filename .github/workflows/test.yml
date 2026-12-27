@@ -1,0 +1,39 @@
+on:
+  pull_request:
+  workflow_call:
+
+name: Test
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+    - uses: actions/checkout@v7
+    - uses: actions/setup-node@v7
+      with:
+        node-version: '24'
+        cache: npm
+
+    - run: npm ci
+
+    - name: Build bundle
+      run: npm run build
+
+    - name: Install browsers
+      run: npx playwright install --with-deps --only-shell firefox chromium
+
+    - name: Run tests
+      run: npm test
+
+    - name: Upload test report
+      if: failure()
+      uses: actions/upload-artifact@v7
+      with:
+        name: playwright-report
+        path: playwright-report
+        if-no-files-found: ignore
