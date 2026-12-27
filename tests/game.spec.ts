@@ -191,3 +191,17 @@ test("uses the first preferred language that is supported", async ({page}) => {
     await page.reload();
     await expect(page.locator("html")).toHaveAttribute("lang", "sv");
 });
+
+for (const [name, width, height] of [
+    ["an unfolded Samsung Fold", 805, 786],
+    ["a phone", 390, 844],
+    ["a phone in landscape", 844, 390],
+] as const) {
+    test(`fits on ${name}`, async ({page}) => {
+        await page.setViewportSize({width, height});
+        await expect(options(page)).toHaveCount(4);
+        for (const element of [map(page), ...await options(page).all()]) {
+            await expect(element).toBeInViewport({ratio: 1});
+        }
+    });
+}
