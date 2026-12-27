@@ -2,7 +2,7 @@
 
 A geography quiz game where you're shown a map of a country and guess which country it is. Test your geography knowledge and have fun learning about countries around the world!
 
-## Live Demo
+## Play Live
 
 The game is available online at [jorden.simonolander.org](https://jorden.simonolander.org).
 
@@ -43,7 +43,7 @@ To build the application for production:
 npm run build
 ```
 
-You will find the artefacts in [out](out).
+You will find the artifacts in [out](out).
 
 ## Release
 
