@@ -2,14 +2,16 @@
 
 import buildInfo from "./build.json"
 import countries from "./countries.json"
-import {useState} from "react";
+import {type Language, messages, useLanguage} from "./i18n"
+import {useEffect, useState} from "react";
 
 const buildDate = new Date(buildInfo.buildTime).toLocaleDateString("sv-SE")
 const buildDateTime = new Date(buildInfo.buildTime).toLocaleString("sv-SE")
 const countryNameIndexMap = new Map(countries.map((country, index) => [country.name, index]))
 
 interface Country {
-    name: string
+    name: string // In English, also identifies the country
+    names: Record<Exclude<Language, "en">, string>
     svg: string
     tags: string[]
 }
@@ -25,6 +27,10 @@ interface Question {
 }
 
 type History = AnsweredQuestion[]
+
+function getCountryName(country: Country, language: Language): string {
+    return language === "en" ? country.name : country.names[language]
+}
 
 function chooseRandomCountry(history: History): Country {
     const numberOfCorrectGuesses = countries.map(_ => 0)
@@ -88,6 +94,20 @@ function createRandomQuestion(history: History): Question {
 }
 
 export default function Home() {
+    const language = useLanguage()
+
+    useEffect(() => {
+        if (language) {
+            document.documentElement.lang = language
+        }
+    }, [language])
+
+    // The language and the random question differ between visitors, so the game can't be prerendered.
+    return language && <Game language={language}/>
+}
+
+function Game({language}: {language: Language}) {
+    const text = messages[language]
     const [history, setHistory] = useState<History>([])
     const [question, setQuestion] = useState(() => createRandomQuestion(history))
     const [score, setScore] = useState(0)
@@ -95,6 +115,7 @@ export default function Home() {
     const [loading, setLoading] = useState(true)
     const [answer, setAnswer] = useState<Country>()
     const {country, options} = question
+    const correctCountryName = <span className="correct-country-name">{getCountryName(country, language)}</span>
 
     const submitAnswer = (answer: Country) => {
         setHistory(it => [...it, {question, answer}])
@@ -115,14 +136,14 @@ export default function Home() {
     return (
         <div className="root">
             <a className="github-link" href="https://github.com/simonolander/jorden">
-                <img src="/github-logo.svg" alt="Source code"/>
+                <img src="/github-logo.svg" alt={text.sourceCode}/>
             </a>
             <div className="container">
                 <img
                     className={`map ${loading ? 'loading' : ''}`}
                     onLoad={() => setLoading(false)}
                     src={country.svg}
-                    alt="A map with a region highlighted in green"
+                    alt={text.mapAlt}
                 />
                 <div className="options">
                     {answer
@@ -132,22 +153,22 @@ export default function Home() {
                                     answer === country
                                         ? (
                                             <p className="success-message">
-                                                <span className="correct-country-name">{country.name}</span>, nice!
+                                                {text.correct(correctCountryName)}
                                             </p>
                                         )
                                         : (
                                             <p className="error-message">
-                                                Not {answer.name}, but <span className="correct-country-name">{country.name}</span>!
+                                                {text.incorrect(getCountryName(answer, language), correctCountryName)}
                                             </p>
                                         )
                                 }
-                                <button className="new-game" onClick={() => onNewGameClick()} autoFocus>Again!</button>
-                                <p className="score">You've answered <strong>{score} out of {total}</strong> correctly!</p>
+                                <button className="new-game" onClick={() => onNewGameClick()} autoFocus>{text.playAgain}</button>
+                                <p className="score">{text.score(score, total)}</p>
                             </>
                         )
                         : (
                             options.map((option, i) => (
-                                <button key={i} onClick={() => submitAnswer(option)}>{option.name}</button>
+                                <button key={i} onClick={() => submitAnswer(option)}>{getCountryName(option, language)}</button>
                             ))
                         )
                     }

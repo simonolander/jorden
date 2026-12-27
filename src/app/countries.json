@@ -1,6 +1,10 @@
 [
   {
     "name": "Estonia",
+    "names": {
+      "sv": "Estland",
+      "fr": "Estonie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Northern Europe",
@@ -11,6 +15,10 @@
   },
   {
     "name": "Latvia",
+    "names": {
+      "sv": "Lettland",
+      "fr": "Lettonie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Northern Europe",
@@ -21,6 +29,10 @@
   },
   {
     "name": "Lithuania",
+    "names": {
+      "sv": "Litauen",
+      "fr": "Lituanie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Northern Europe",
@@ -31,6 +43,10 @@
   },
   {
     "name": "Malta",
+    "names": {
+      "sv": "Malta",
+      "fr": "Malte"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
@@ -42,6 +58,10 @@
   },
   {
     "name": "San Marino",
+    "names": {
+      "sv": "San Marino",
+      "fr": "Saint-Marin"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
@@ -52,6 +72,10 @@
   },
   {
     "name": "Vatican City",
+    "names": {
+      "sv": "Vatikanstaten",
+      "fr": "Vatican"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
@@ -62,6 +86,10 @@
   },
   {
     "name": "Andorra",
+    "names": {
+      "sv": "Andorra",
+      "fr": "Andorre"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
@@ -72,6 +100,10 @@
   },
   {
     "name": "Austria",
+    "names": {
+      "sv": "Österrike",
+      "fr": "Autriche"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Austria_(orthographic_projection).svg",
     "tags": [
       "Western Europe",
@@ -82,6 +114,10 @@
   },
   {
     "name": "Ireland",
+    "names": {
+      "sv": "Irland",
+      "fr": "Irlande"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
@@ -93,6 +129,10 @@
   },
   {
     "name": "Liechtenstein",
+    "names": {
+      "sv": "Liechtenstein",
+      "fr": "Liechtenstein"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
@@ -103,6 +143,10 @@
   },
   {
     "name": "Luxembourg",
+    "names": {
+      "sv": "Luxemburg",
+      "fr": "Luxembourg"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
@@ -113,6 +157,10 @@
   },
   {
     "name": "Monaco",
+    "names": {
+      "sv": "Monaco",
+      "fr": "Monaco"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Europe",
@@ -123,6 +171,10 @@
   },
   {
     "name": "Greece",
+    "names": {
+      "sv": "Grekland",
+      "fr": "Grèce"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Europe",
@@ -133,6 +185,10 @@
   },
   {
     "name": "Croatia",
+    "names": {
+      "sv": "Kroatien",
+      "fr": "Croatie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Europe",
@@ -143,6 +199,10 @@
   },
   {
     "name": "Hungary",
+    "names": {
+      "sv": "Ungern",
+      "fr": "Hongrie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Europe",
@@ -153,6 +213,10 @@
   },
   {
     "name": "Moldova",
+    "names": {
+      "sv": "Moldavien",
+      "fr": "Moldavie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Europe",
@@ -163,6 +227,10 @@
   },
   {
     "name": "Slovakia",
+    "names": {
+      "sv": "Slovakien",
+      "fr": "Slovaquie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Europe",
@@ -173,6 +241,10 @@
   },
   {
     "name": "Slovenia",
+    "names": {
+      "sv": "Slovenien",
+      "fr": "Slovénie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Slovenia_(orthographic_projection)_gray_and_green_scheme_globe.svg",
     "tags": [
       "Eastern Europe",
@@ -183,6 +255,10 @@
   },
   {
     "name": "Ukraine",
+    "names": {
+      "sv": "Ukraina",
+      "fr": "Ukraine"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Ukraine_(orthographic_projection).svg",
     "tags": [
       "Eastern Europe",
@@ -193,6 +269,10 @@
   },
   {
     "name": "Burundi",
+    "names": {
+      "sv": "Burundi",
+      "fr": "Burundi"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Burundi_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -203,6 +283,10 @@
   },
   {
     "name": "Comoros",
+    "names": {
+      "sv": "Komorerna",
+      "fr": "Comores"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Comoros_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -214,6 +298,10 @@
   },
   {
     "name": "Djibouti",
+    "names": {
+      "sv": "Djibouti",
+      "fr": "Djibouti"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Djibouti_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -224,6 +312,10 @@
   },
   {
     "name": "Eritrea",
+    "names": {
+      "sv": "Eritrea",
+      "fr": "Érythrée"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Eritrea_(Africa_orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -234,6 +326,10 @@
   },
   {
     "name": "Ethiopia",
+    "names": {
+      "sv": "Etiopien",
+      "fr": "Éthiopie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Ethiopia_(Africa_orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -244,6 +340,10 @@
   },
   {
     "name": "Kenya",
+    "names": {
+      "sv": "Kenya",
+      "fr": "Kenya"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Kenya_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -254,6 +354,10 @@
   },
   {
     "name": "Madagascar",
+    "names": {
+      "sv": "Madagaskar",
+      "fr": "Madagascar"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Madagascar_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -265,6 +369,10 @@
   },
   {
     "name": "Malawi",
+    "names": {
+      "sv": "Malawi",
+      "fr": "Malawi"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Malawi_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -275,6 +383,10 @@
   },
   {
     "name": "Mauritius",
+    "names": {
+      "sv": "Mauritius",
+      "fr": "Maurice"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Mauritius_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -286,6 +398,10 @@
   },
   {
     "name": "Mayotte",
+    "names": {
+      "sv": "Mayotte",
+      "fr": "Mayotte"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Mayotte_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -297,6 +413,10 @@
   },
   {
     "name": "Mozambique",
+    "names": {
+      "sv": "Moçambique",
+      "fr": "Mozambique"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Mozambique_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -307,6 +427,10 @@
   },
   {
     "name": "Tanzania",
+    "names": {
+      "sv": "Tanzania",
+      "fr": "Tanzanie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Tanzania_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -317,6 +441,10 @@
   },
   {
     "name": "Somalia",
+    "names": {
+      "sv": "Somalia",
+      "fr": "Somalie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Somalia_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -327,6 +455,10 @@
   },
   {
     "name": "Uganda",
+    "names": {
+      "sv": "Uganda",
+      "fr": "Ouganda"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Uganda_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -337,6 +469,10 @@
   },
   {
     "name": "Rwanda",
+    "names": {
+      "sv": "Rwanda",
+      "fr": "Rwanda"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Rwanda_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -347,6 +483,10 @@
   },
   {
     "name": "Seychelles",
+    "names": {
+      "sv": "Seychellerna",
+      "fr": "Seychelles"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Seychelles_(orthographic_projection).svg",
     "tags": [
       "Eastern Africa",
@@ -358,6 +498,10 @@
   },
   {
     "name": "Lesotho",
+    "names": {
+      "sv": "Lesotho",
+      "fr": "Lesotho"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Lesotho_(orthographic_projection).svg",
     "tags": [
       "Southern Africa",
@@ -368,6 +512,10 @@
   },
   {
     "name": "South Africa",
+    "names": {
+      "sv": "Sydafrika",
+      "fr": "Afrique du Sud"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:South_Africa_(orthographic_projection).svg",
     "tags": [
       "Southern Africa",
@@ -378,6 +526,10 @@
   },
   {
     "name": "Zambia",
+    "names": {
+      "sv": "Zambia",
+      "fr": "Zambie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Zambia_(orthographic_projection).svg",
     "tags": [
       "Southern Africa",
@@ -388,6 +540,10 @@
   },
   {
     "name": "Zimbabwe",
+    "names": {
+      "sv": "Zimbabwe",
+      "fr": "Zimbabwe"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Zimbabwe_(orthographic_projection).svg",
     "tags": [
       "Southern Africa",
@@ -398,6 +554,10 @@
   },
   {
     "name": "Botswana",
+    "names": {
+      "sv": "Botswana",
+      "fr": "Botswana"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Botswana_(orthographic_projection).svg",
     "tags": [
       "Southern Africa",
@@ -408,6 +568,10 @@
   },
   {
     "name": "Namibia",
+    "names": {
+      "sv": "Namibia",
+      "fr": "Namibie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Namibia_(orthographic_projection).svg",
     "tags": [
       "Southern Africa",
@@ -418,6 +582,10 @@
   },
   {
     "name": "Eswatini",
+    "names": {
+      "sv": "Eswatini",
+      "fr": "Eswatini"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Eswatini_(orthographic_projection).svg",
     "tags": [
       "Southern Africa",
@@ -428,6 +596,10 @@
   },
   {
     "name": "Angola",
+    "names": {
+      "sv": "Angola",
+      "fr": "Angola"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Angola_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -438,6 +610,10 @@
   },
   {
     "name": "Cameroon",
+    "names": {
+      "sv": "Kamerun",
+      "fr": "Cameroun"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Cameroon_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -448,6 +624,10 @@
   },
   {
     "name": "Central African Republic",
+    "names": {
+      "sv": "Centralafrikanska republiken",
+      "fr": "République centrafricaine"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Central_African_Republic_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -458,6 +638,10 @@
   },
   {
     "name": "Chad",
+    "names": {
+      "sv": "Tchad",
+      "fr": "Tchad"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Chad_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -468,6 +652,10 @@
   },
   {
     "name": "Republic of the Congo",
+    "names": {
+      "sv": "Kongo-Brazzaville",
+      "fr": "Congo-Brazzaville"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Republic_of_the_Congo_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -478,6 +666,10 @@
   },
   {
     "name": "Democratic Republic of the Congo",
+    "names": {
+      "sv": "Kongo-Kinshasa",
+      "fr": "Congo-Kinshasa"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -488,6 +680,10 @@
   },
   {
     "name": "Gabon",
+    "names": {
+      "sv": "Gabon",
+      "fr": "Gabon"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Gabon_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -498,6 +694,10 @@
   },
   {
     "name": "South Sudan",
+    "names": {
+      "sv": "Sydsudan",
+      "fr": "Soudan du Sud"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:South_Sudan_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -508,6 +708,10 @@
   },
   {
     "name": "Equatorial Guinea",
+    "names": {
+      "sv": "Ekvatorialguinea",
+      "fr": "Guinée équatoriale"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Equatorial_Guinea_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -518,6 +722,10 @@
   },
   {
     "name": "São Tomé and Príncipe",
+    "names": {
+      "sv": "São Tomé och Príncipe",
+      "fr": "Sao Tomé-et-Principe"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:São_Tomé_and_Príncipe_(orthographic_projection).svg",
     "tags": [
       "Central Africa",
@@ -529,6 +737,10 @@
   },
   {
     "name": "Algeria",
+    "names": {
+      "sv": "Algeriet",
+      "fr": "Algérie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Algeria_(orthographic_projection).svg",
     "tags": [
       "Northern Africa",
@@ -539,6 +751,10 @@
   },
   {
     "name": "Egypt",
+    "names": {
+      "sv": "Egypten",
+      "fr": "Égypte"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Egypt_(orthographic_projection).svg",
     "tags": [
       "Northern Africa",
@@ -549,6 +765,10 @@
   },
   {
     "name": "Libya",
+    "names": {
+      "sv": "Libyen",
+      "fr": "Libye"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Libya_(Libya_centered;_orthographic_projection).svg",
     "tags": [
       "Northern Africa",
@@ -559,6 +779,10 @@
   },
   {
     "name": "Morocco",
+    "names": {
+      "sv": "Marocko",
+      "fr": "Maroc"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Morocco_(orthographic_projection,_WS_claimed).svg",
     "tags": [
       "Northern Africa",
@@ -569,6 +793,10 @@
   },
   {
     "name": "Sudan",
+    "names": {
+      "sv": "Sudan",
+      "fr": "Soudan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Sudan_(orthographic_projection).svg",
     "tags": [
       "Northern Africa",
@@ -579,6 +807,10 @@
   },
   {
     "name": "Tunisia",
+    "names": {
+      "sv": "Tunisien",
+      "fr": "Tunisie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Tunisia_(orthographic_projection).svg",
     "tags": [
       "Northern Africa",
@@ -589,6 +821,10 @@
   },
   {
     "name": "Benin",
+    "names": {
+      "sv": "Benin",
+      "fr": "Bénin"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Benin_(orthographic_projection_with_inset).svg",
     "tags": [
       "Western Africa",
@@ -599,6 +835,10 @@
   },
   {
     "name": "Burkina Faso",
+    "names": {
+      "sv": "Burkina Faso",
+      "fr": "Burkina Faso"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Burkina_Faso_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -609,6 +849,10 @@
   },
   {
     "name": "Cape Verde",
+    "names": {
+      "sv": "Kap Verde",
+      "fr": "Cap-Vert"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Cape_Verde_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -620,6 +864,10 @@
   },
   {
     "name": "Côte d'Ivoire",
+    "names": {
+      "sv": "Elfenbenskusten",
+      "fr": "Côte d'Ivoire"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:C%C3%B4te_d%27Ivoire_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -630,6 +878,10 @@
   },
   {
     "name": "Gambia",
+    "names": {
+      "sv": "Gambia",
+      "fr": "Gambie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Gambia_(orthographic_projection_with_inset).svg",
     "tags": [
       "Western Africa",
@@ -640,6 +892,10 @@
   },
   {
     "name": "Ghana",
+    "names": {
+      "sv": "Ghana",
+      "fr": "Ghana"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Ghana_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -650,6 +906,10 @@
   },
   {
     "name": "Guinea",
+    "names": {
+      "sv": "Guinea",
+      "fr": "Guinée"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Guinea_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -660,6 +920,10 @@
   },
   {
     "name": "Liberia",
+    "names": {
+      "sv": "Liberia",
+      "fr": "Liberia"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Liberia_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -670,6 +934,10 @@
   },
   {
     "name": "Mali",
+    "names": {
+      "sv": "Mali",
+      "fr": "Mali"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Mali_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -680,6 +948,10 @@
   },
   {
     "name": "Mauritania",
+    "names": {
+      "sv": "Mauretanien",
+      "fr": "Mauritanie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Mauritania_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -690,6 +962,10 @@
   },
   {
     "name": "Niger",
+    "names": {
+      "sv": "Niger",
+      "fr": "Niger"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Niger_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -700,6 +976,10 @@
   },
   {
     "name": "Nigeria",
+    "names": {
+      "sv": "Nigeria",
+      "fr": "Nigeria"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -710,6 +990,10 @@
   },
   {
     "name": "Senegal",
+    "names": {
+      "sv": "Senegal",
+      "fr": "Sénégal"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Senegal_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -720,6 +1004,10 @@
   },
   {
     "name": "Sierra Leone",
+    "names": {
+      "sv": "Sierra Leone",
+      "fr": "Sierra Leone"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Sierra_Leone_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -730,6 +1018,10 @@
   },
   {
     "name": "Guinea-Bissau",
+    "names": {
+      "sv": "Guinea-Bissau",
+      "fr": "Guinée-Bissau"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Guinea-Bissau_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -740,6 +1032,10 @@
   },
   {
     "name": "Togo",
+    "names": {
+      "sv": "Togo",
+      "fr": "Togo"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Togo_(orthographic_projection).svg",
     "tags": [
       "Western Africa",
@@ -750,6 +1046,10 @@
   },
   {
     "name": "Greenland",
+    "names": {
+      "sv": "Grönland",
+      "fr": "Groenland"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Greenland_(orthographic_projection).svg",
     "tags": [
       "North America"
@@ -759,6 +1059,10 @@
   },
   {
     "name": "Canada",
+    "names": {
+      "sv": "Kanada",
+      "fr": "Canada"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Canada_(orthographic_projection).svg",
     "tags": [
       "North America"
@@ -768,6 +1072,10 @@
   },
   {
     "name": "United States of America",
+    "names": {
+      "sv": "USA",
+      "fr": "États-Unis"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:United_States_(orthographic_projection).svg",
     "tags": [
       "North America"
@@ -777,6 +1085,10 @@
   },
   {
     "name": "Mexico",
+    "names": {
+      "sv": "Mexiko",
+      "fr": "Mexique"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Mexico_(orthographic_projection).svg",
     "tags": [
       "North America"
@@ -786,6 +1098,10 @@
   },
   {
     "name": "Guatemala",
+    "names": {
+      "sv": "Guatemala",
+      "fr": "Guatemala"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Guatemala_(orthographic_projection).svg",
     "tags": [
       "Central America"
@@ -795,6 +1111,10 @@
   },
   {
     "name": "El Salvador",
+    "names": {
+      "sv": "El Salvador",
+      "fr": "Salvador"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Orthographic_Map_of_El_Salvador.svg",
     "tags": [
       "Central America"
@@ -804,6 +1124,10 @@
   },
   {
     "name": "Honduras",
+    "names": {
+      "sv": "Honduras",
+      "fr": "Honduras"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Honduras_(orthographic_projection).svg",
     "tags": [
       "Central America"
@@ -813,6 +1137,10 @@
   },
   {
     "name": "Nicaragua",
+    "names": {
+      "sv": "Nicaragua",
+      "fr": "Nicaragua"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Nicaragua_(orthographic_projection).svg",
     "tags": [
       "Central America"
@@ -822,6 +1150,10 @@
   },
   {
     "name": "Costa Rica",
+    "names": {
+      "sv": "Costa Rica",
+      "fr": "Costa Rica"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Costa_Rica_(orthographic_projection).svg",
     "tags": [
       "Central America"
@@ -831,6 +1163,10 @@
   },
   {
     "name": "Panama",
+    "names": {
+      "sv": "Panama",
+      "fr": "Panama"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Panama_(orthographic_projection).svg",
     "tags": [
       "Central America"
@@ -840,6 +1176,10 @@
   },
   {
     "name": "Belize",
+    "names": {
+      "sv": "Belize",
+      "fr": "Belize"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:BLZ_orthographic.svg",
     "tags": [
       "Central America"
@@ -849,6 +1189,10 @@
   },
   {
     "name": "Trinidad and Tobago",
+    "names": {
+      "sv": "Trinidad och Tobago",
+      "fr": "Trinité-et-Tobago"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_(orthographic_projection).svg",
     "tags": [
       "North America",
@@ -859,6 +1203,10 @@
   },
   {
     "name": "Cuba",
+    "names": {
+      "sv": "Kuba",
+      "fr": "Cuba"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Cuba_(orthographic_projection).svg",
     "tags": [
       "North America",
@@ -869,6 +1217,10 @@
   },
   {
     "name": "Dominican Republic",
+    "names": {
+      "sv": "Dominikanska republiken",
+      "fr": "République dominicaine"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Dominican_Republic_(orthographic_projection).svg",
     "tags": [
       "North America",
@@ -879,6 +1231,10 @@
   },
   {
     "name": "Haiti",
+    "names": {
+      "sv": "Haiti",
+      "fr": "Haïti"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Haiti_(orthographic_projection).svg",
     "tags": [
       "North America",
@@ -889,6 +1245,10 @@
   },
   {
     "name": "Jamaica",
+    "names": {
+      "sv": "Jamaica",
+      "fr": "Jamaïque"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Jamaica_(orthographic_projection).svg",
     "tags": [
       "North America",
@@ -899,6 +1259,10 @@
   },
   {
     "name": "Antigua and Barbuda",
+    "names": {
+      "sv": "Antigua och Barbuda",
+      "fr": "Antigua-et-Barbuda"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:ATG_orthographic.svg",
     "tags": [
       "North America",
@@ -909,6 +1273,10 @@
   },
   {
     "name": "Bahamas",
+    "names": {
+      "sv": "Bahamas",
+      "fr": "Bahamas"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
@@ -919,6 +1287,10 @@
   },
   {
     "name": "Barbados",
+    "names": {
+      "sv": "Barbados",
+      "fr": "Barbade"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:BRB_orthographic.svg",
     "tags": [
       "North America",
@@ -929,6 +1301,10 @@
   },
   {
     "name": "Dominica",
+    "names": {
+      "sv": "Dominica",
+      "fr": "Dominique"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
@@ -939,6 +1315,10 @@
   },
   {
     "name": "Grenada",
+    "names": {
+      "sv": "Grenada",
+      "fr": "Grenade"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
@@ -949,6 +1329,10 @@
   },
   {
     "name": "Saint Kitts and Nevis",
+    "names": {
+      "sv": "Saint Kitts och Nevis",
+      "fr": "Saint-Christophe-et-Niévès"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:KNA_orthographic.svg",
     "tags": [
       "North America",
@@ -959,6 +1343,10 @@
   },
   {
     "name": "Saint Lucia",
+    "names": {
+      "sv": "Saint Lucia",
+      "fr": "Sainte-Lucie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
@@ -969,6 +1357,10 @@
   },
   {
     "name": "Saint Vincent and the Grenadines",
+    "names": {
+      "sv": "Saint Vincent och Grenadinerna",
+      "fr": "Saint-Vincent-et-les-Grenadines"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:VCT_orthographic.svg",
     "tags": [
       "North America",
@@ -979,6 +1371,10 @@
   },
   {
     "name": "Argentina",
+    "names": {
+      "sv": "Argentina",
+      "fr": "Argentine"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Argentina_orthographic.svg",
     "tags": [
       "South America"
@@ -988,6 +1384,10 @@
   },
   {
     "name": "Bolivia",
+    "names": {
+      "sv": "Bolivia",
+      "fr": "Bolivie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Bolivia_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -997,6 +1397,10 @@
   },
   {
     "name": "Brazil",
+    "names": {
+      "sv": "Brasilien",
+      "fr": "Brésil"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:BRA_orthographic.svg",
     "tags": [
       "South America"
@@ -1006,6 +1410,10 @@
   },
   {
     "name": "Chile",
+    "names": {
+      "sv": "Chile",
+      "fr": "Chili"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Chile_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -1015,6 +1423,10 @@
   },
   {
     "name": "Colombia",
+    "names": {
+      "sv": "Colombia",
+      "fr": "Colombie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:COL_orthographic.svg",
     "tags": [
       "South America"
@@ -1024,6 +1436,10 @@
   },
   {
     "name": "Ecuador",
+    "names": {
+      "sv": "Ecuador",
+      "fr": "Équateur"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Ecuador_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -1033,6 +1449,10 @@
   },
   {
     "name": "French Guiana",
+    "names": {
+      "sv": "Franska Guyana",
+      "fr": "Guyane française"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:French_Guiana_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -1042,6 +1462,10 @@
   },
   {
     "name": "Guyana",
+    "names": {
+      "sv": "Guyana",
+      "fr": "Guyana"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Guyana_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -1051,6 +1475,10 @@
   },
   {
     "name": "Paraguay",
+    "names": {
+      "sv": "Paraguay",
+      "fr": "Paraguay"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Paraguay_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -1060,6 +1488,10 @@
   },
   {
     "name": "Peru",
+    "names": {
+      "sv": "Peru",
+      "fr": "Pérou"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Peru_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -1069,6 +1501,10 @@
   },
   {
     "name": "Suriname",
+    "names": {
+      "sv": "Surinam",
+      "fr": "Suriname"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Suriname_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -1078,6 +1514,10 @@
   },
   {
     "name": "Uruguay",
+    "names": {
+      "sv": "Uruguay",
+      "fr": "Uruguay"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Uruguay_(orthographic_projection).svg",
     "tags": [
       "South America"
@@ -1087,6 +1527,10 @@
   },
   {
     "name": "Venezuela",
+    "names": {
+      "sv": "Venezuela",
+      "fr": "Venezuela"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:VEN_orthographic.svg",
     "tags": [
       "South America"
@@ -1096,6 +1540,10 @@
   },
   {
     "name": "China",
+    "names": {
+      "sv": "Kina",
+      "fr": "Chine"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:People%27s_Republic_of_China_(orthographic_projection).svg",
     "tags": [
       "East Asia",
@@ -1106,6 +1554,10 @@
   },
   {
     "name": "Japan",
+    "names": {
+      "sv": "Japan",
+      "fr": "Japon"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Japan_(orthographic_projection).svg",
     "tags": [
       "East Asia",
@@ -1117,6 +1569,10 @@
   },
   {
     "name": "Mongolia",
+    "names": {
+      "sv": "Mongoliet",
+      "fr": "Mongolie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Mongolia_(orthographic_projection).svg",
     "tags": [
       "East Asia",
@@ -1127,6 +1583,10 @@
   },
   {
     "name": "North Korea",
+    "names": {
+      "sv": "Nordkorea",
+      "fr": "Corée du Nord"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:North_Korea_(orthographic_projection).svg",
     "tags": [
       "East Asia",
@@ -1137,6 +1597,10 @@
   },
   {
     "name": "South Korea",
+    "names": {
+      "sv": "Sydkorea",
+      "fr": "Corée du Sud"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:South_Korea_(orthographic_projection).svg",
     "tags": [
       "East Asia",
@@ -1147,6 +1611,10 @@
   },
   {
     "name": "Taiwan",
+    "names": {
+      "sv": "Taiwan",
+      "fr": "Taïwan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Taiwan_(orthographic_projection;_southeast_Asia_centered).svg",
     "tags": [
       "East Asia",
@@ -1158,6 +1626,10 @@
   },
   {
     "name": "Kazakhstan",
+    "names": {
+      "sv": "Kazakstan",
+      "fr": "Kazakhstan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Kazakhstan_(orthographic_projection).svg",
     "tags": [
       "Central Asia",
@@ -1169,6 +1641,10 @@
   },
   {
     "name": "Tajikistan",
+    "names": {
+      "sv": "Tadzjikistan",
+      "fr": "Tadjikistan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Tajikistan_(orthographic_projection).svg",
     "tags": [
       "Central Asia",
@@ -1179,6 +1655,10 @@
   },
   {
     "name": "Kyrgyzstan",
+    "names": {
+      "sv": "Kirgizistan",
+      "fr": "Kirghizstan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Kyrgyzstan_(orthographic_projection).svg",
     "tags": [
       "Central Asia",
@@ -1189,6 +1669,10 @@
   },
   {
     "name": "Uzbekistan",
+    "names": {
+      "sv": "Uzbekistan",
+      "fr": "Ouzbékistan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD_%D0%BD%D0%B0_%D0%B3%D0%BB%D0%BE%D0%B1%D1%83%D1%81%D0%B5.svg",
     "tags": [
       "Central Asia",
@@ -1199,6 +1683,10 @@
   },
   {
     "name": "Turkmenistan",
+    "names": {
+      "sv": "Turkmenistan",
+      "fr": "Turkménistan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Turkmenistan_(orthographic_projection).svg",
     "tags": [
       "Central Asia",
@@ -1209,6 +1697,10 @@
   },
   {
     "name": "Indonesia",
+    "names": {
+      "sv": "Indonesien",
+      "fr": "Indonésie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Indonesia_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1220,6 +1712,10 @@
   },
   {
     "name": "Malaysia",
+    "names": {
+      "sv": "Malaysia",
+      "fr": "Malaisie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Malaysia_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1230,6 +1726,10 @@
   },
   {
     "name": "Philippines",
+    "names": {
+      "sv": "Filippinerna",
+      "fr": "Philippines"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Philippines_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1241,6 +1741,10 @@
   },
   {
     "name": "Thailand",
+    "names": {
+      "sv": "Thailand",
+      "fr": "Thaïlande"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Thailand_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1251,6 +1755,10 @@
   },
   {
     "name": "Brunei",
+    "names": {
+      "sv": "Brunei",
+      "fr": "Brunei"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Brunei_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1261,6 +1769,10 @@
   },
   {
     "name": "Cambodia",
+    "names": {
+      "sv": "Kambodja",
+      "fr": "Cambodge"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Cambodia_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1271,6 +1783,10 @@
   },
   {
     "name": "Laos",
+    "names": {
+      "sv": "Laos",
+      "fr": "Laos"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Laos_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1281,6 +1797,10 @@
   },
   {
     "name": "Myanmar",
+    "names": {
+      "sv": "Myanmar",
+      "fr": "Myanmar"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Myanmar_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1291,6 +1811,10 @@
   },
   {
     "name": "Singapore",
+    "names": {
+      "sv": "Singapore",
+      "fr": "Singapour"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southeast Asia",
@@ -1302,6 +1826,10 @@
   },
   {
     "name": "Timor-Leste",
+    "names": {
+      "sv": "Östtimor",
+      "fr": "Timor oriental"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Timor_Leste_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1313,6 +1841,10 @@
   },
   {
     "name": "Vietnam",
+    "names": {
+      "sv": "Vietnam",
+      "fr": "Vietnam"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Vietnam_(orthographic_projection).svg",
     "tags": [
       "Southeast Asia",
@@ -1323,6 +1855,10 @@
   },
   {
     "name": "Afghanistan",
+    "names": {
+      "sv": "Afghanistan",
+      "fr": "Afghanistan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Afghanistan_(orthographic_projection).svg",
     "tags": [
       "South Asia",
@@ -1333,6 +1869,10 @@
   },
   {
     "name": "Bangladesh",
+    "names": {
+      "sv": "Bangladesh",
+      "fr": "Bangladesh"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Bangladesh_(orthographic_projection).svg",
     "tags": [
       "South Asia",
@@ -1343,6 +1883,10 @@
   },
   {
     "name": "Bhutan",
+    "names": {
+      "sv": "Bhutan",
+      "fr": "Bhoutan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Bhutan_(orthographic_projection).svg",
     "tags": [
       "South Asia",
@@ -1353,6 +1897,10 @@
   },
   {
     "name": "India",
+    "names": {
+      "sv": "Indien",
+      "fr": "Inde"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:India_(orthographic_projection).svg",
     "tags": [
       "South Asia",
@@ -1363,6 +1911,10 @@
   },
   {
     "name": "Maldives",
+    "names": {
+      "sv": "Maldiverna",
+      "fr": "Maldives"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Maldives_(orthographic_projection).svg",
     "tags": [
       "South Asia",
@@ -1374,6 +1926,10 @@
   },
   {
     "name": "Nepal",
+    "names": {
+      "sv": "Nepal",
+      "fr": "Népal"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Nepal_(orthographic_projection).svg",
     "tags": [
       "South Asia",
@@ -1384,6 +1940,10 @@
   },
   {
     "name": "Pakistan",
+    "names": {
+      "sv": "Pakistan",
+      "fr": "Pakistan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:PAK_orthographic.svg",
     "tags": [
       "South Asia",
@@ -1394,6 +1954,10 @@
   },
   {
     "name": "Sri Lanka",
+    "names": {
+      "sv": "Sri Lanka",
+      "fr": "Sri Lanka"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(orthographic_projection).svg",
     "tags": [
       "South Asia",
@@ -1405,6 +1969,10 @@
   },
   {
     "name": "Georgia",
+    "names": {
+      "sv": "Georgien",
+      "fr": "Géorgie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Georgia_(orthographic--projection).svg",
     "tags": [
       "Western Asia",
@@ -1416,6 +1984,10 @@
   },
   {
     "name": "Armenia",
+    "names": {
+      "sv": "Armenien",
+      "fr": "Arménie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Armenia_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1427,6 +1999,10 @@
   },
   {
     "name": "Azerbaijan",
+    "names": {
+      "sv": "Azerbajdzjan",
+      "fr": "Azerbaïdjan"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Azerbaijan_orthographic_projection.svg",
     "tags": [
       "Western Asia",
@@ -1438,6 +2014,10 @@
   },
   {
     "name": "Iran",
+    "names": {
+      "sv": "Iran",
+      "fr": "Iran"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Iran_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1448,6 +2028,10 @@
   },
   {
     "name": "Iraq",
+    "names": {
+      "sv": "Irak",
+      "fr": "Irak"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Iraq_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1458,6 +2042,10 @@
   },
   {
     "name": "Israel",
+    "names": {
+      "sv": "Israel",
+      "fr": "Israël"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Israel_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1468,6 +2056,10 @@
   },
   {
     "name": "Jordan",
+    "names": {
+      "sv": "Jordanien",
+      "fr": "Jordanie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Jordan_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1478,6 +2070,10 @@
   },
   {
     "name": "Saudi Arabia",
+    "names": {
+      "sv": "Saudiarabien",
+      "fr": "Arabie saoudite"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Saudi_Arabia_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1488,6 +2084,10 @@
   },
   {
     "name": "Palestine",
+    "names": {
+      "sv": "Palestina",
+      "fr": "Palestine"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:State_of_Palestine_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1498,6 +2098,10 @@
   },
   {
     "name": "Syria",
+    "names": {
+      "sv": "Syrien",
+      "fr": "Syrie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Syria_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1508,6 +2112,10 @@
   },
   {
     "name": "Lebanon",
+    "names": {
+      "sv": "Libanon",
+      "fr": "Liban"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Lebanon_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1518,6 +2126,10 @@
   },
   {
     "name": "Turkey",
+    "names": {
+      "sv": "Turkiet",
+      "fr": "Turquie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Turkey_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1529,6 +2141,10 @@
   },
   {
     "name": "United Arab Emirates",
+    "names": {
+      "sv": "Förenade Arabemiraten",
+      "fr": "Émirats arabes unis"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:United_Arab_Emirates_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1539,6 +2155,10 @@
   },
   {
     "name": "Cyprus",
+    "names": {
+      "sv": "Cypern",
+      "fr": "Chypre"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Island_of_Cyprus_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1549,6 +2169,10 @@
   },
   {
     "name": "Albania",
+    "names": {
+      "sv": "Albanien",
+      "fr": "Albanie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Albania_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1559,6 +2183,10 @@
   },
   {
     "name": "Belarus",
+    "names": {
+      "sv": "Belarus",
+      "fr": "Biélorussie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Belarus_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1569,6 +2197,10 @@
   },
   {
     "name": "Belgium",
+    "names": {
+      "sv": "Belgien",
+      "fr": "Belgique"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Belgium_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1579,6 +2211,10 @@
   },
   {
     "name": "Bosnia and Herzegovina",
+    "names": {
+      "sv": "Bosnien och Hercegovina",
+      "fr": "Bosnie-Herzégovine"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Bosnia_and_Herzegovina_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1589,6 +2225,10 @@
   },
   {
     "name": "Bulgaria",
+    "names": {
+      "sv": "Bulgarien",
+      "fr": "Bulgarie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Bulgaria_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1599,6 +2239,10 @@
   },
   {
     "name": "Czech Republic",
+    "names": {
+      "sv": "Tjeckien",
+      "fr": "Tchéquie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Czech_Republic_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1609,6 +2253,10 @@
   },
   {
     "name": "Denmark",
+    "names": {
+      "sv": "Danmark",
+      "fr": "Danemark"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Denmark_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1619,6 +2267,10 @@
   },
   {
     "name": "Finland",
+    "names": {
+      "sv": "Finland",
+      "fr": "Finlande"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Finland_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1629,6 +2281,10 @@
   },
   {
     "name": "France",
+    "names": {
+      "sv": "Frankrike",
+      "fr": "France"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:France_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1639,6 +2295,10 @@
   },
   {
     "name": "Germany",
+    "names": {
+      "sv": "Tyskland",
+      "fr": "Allemagne"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Germany_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1649,6 +2309,10 @@
   },
   {
     "name": "Iceland",
+    "names": {
+      "sv": "Island",
+      "fr": "Islande"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Iceland_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1660,6 +2324,10 @@
   },
   {
     "name": "Italy",
+    "names": {
+      "sv": "Italien",
+      "fr": "Italie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Italy_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1670,6 +2338,10 @@
   },
   {
     "name": "Bahrain",
+    "names": {
+      "sv": "Bahrain",
+      "fr": "Bahreïn"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
@@ -1681,6 +2353,10 @@
   },
   {
     "name": "Kuwait",
+    "names": {
+      "sv": "Kuwait",
+      "fr": "Koweït"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:KWT_orthographic.svg",
     "tags": [
       "Western Asia",
@@ -1691,6 +2367,10 @@
   },
   {
     "name": "Oman",
+    "names": {
+      "sv": "Oman",
+      "fr": "Oman"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Oman_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1701,6 +2381,10 @@
   },
   {
     "name": "Qatar",
+    "names": {
+      "sv": "Qatar",
+      "fr": "Qatar"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:QAT_orthographic.svg",
     "tags": [
       "Western Asia",
@@ -1711,6 +2395,10 @@
   },
   {
     "name": "Yemen",
+    "names": {
+      "sv": "Jemen",
+      "fr": "Yémen"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Yemen_(orthographic_projection).svg",
     "tags": [
       "Western Asia",
@@ -1721,6 +2409,10 @@
   },
   {
     "name": "Kosovo",
+    "names": {
+      "sv": "Kosovo",
+      "fr": "Kosovo"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Kosovo_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1731,6 +2423,10 @@
   },
   {
     "name": "North Macedonia",
+    "names": {
+      "sv": "Nordmakedonien",
+      "fr": "Macédoine du Nord"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:North_Macedonia_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1741,6 +2437,10 @@
   },
   {
     "name": "Montenegro",
+    "names": {
+      "sv": "Montenegro",
+      "fr": "Monténégro"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Montenegro_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1751,6 +2451,10 @@
   },
   {
     "name": "Netherlands",
+    "names": {
+      "sv": "Nederländerna",
+      "fr": "Pays-Bas"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Netherlands_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1761,6 +2465,10 @@
   },
   {
     "name": "Norway",
+    "names": {
+      "sv": "Norge",
+      "fr": "Norvège"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Norway_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1771,6 +2479,10 @@
   },
   {
     "name": "Poland",
+    "names": {
+      "sv": "Polen",
+      "fr": "Pologne"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Poland_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1781,6 +2493,10 @@
   },
   {
     "name": "Portugal",
+    "names": {
+      "sv": "Portugal",
+      "fr": "Portugal"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Portugal_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1791,6 +2507,10 @@
   },
   {
     "name": "Romania",
+    "names": {
+      "sv": "Rumänien",
+      "fr": "Roumanie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Romania_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1801,6 +2521,10 @@
   },
   {
     "name": "Russia",
+    "names": {
+      "sv": "Ryssland",
+      "fr": "Russie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Russian_Federation_(orthographic_projection)_-_Crimea_disputed.svg",
     "tags": [
       "Northern Asia",
@@ -1812,6 +2536,10 @@
   },
   {
     "name": "Serbia",
+    "names": {
+      "sv": "Serbien",
+      "fr": "Serbie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Serbia_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1822,6 +2550,10 @@
   },
   {
     "name": "Spain",
+    "names": {
+      "sv": "Spanien",
+      "fr": "Espagne"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Spain_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1832,6 +2564,10 @@
   },
   {
     "name": "Sweden",
+    "names": {
+      "sv": "Sverige",
+      "fr": "Suède"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Sweden_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1842,6 +2578,10 @@
   },
   {
     "name": "Switzerland",
+    "names": {
+      "sv": "Schweiz",
+      "fr": "Suisse"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Switzerland_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1852,6 +2592,10 @@
   },
   {
     "name": "United Kingdom",
+    "names": {
+      "sv": "Storbritannien",
+      "fr": "Royaume-Uni"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:United_Kingdom_(orthographic_projection).svg",
     "tags": [
       "Europe",
@@ -1863,6 +2607,10 @@
   },
   {
     "name": "Australia",
+    "names": {
+      "sv": "Australien",
+      "fr": "Australie"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Australia_(orthographic_projection).svg",
     "tags": [
       "Oceania",
@@ -1873,6 +2621,10 @@
   },
   {
     "name": "Fiji",
+    "names": {
+      "sv": "Fiji",
+      "fr": "Fidji"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Fiji_(orthographic_projection).svg",
     "tags": [
       "Oceania",
@@ -1883,6 +2635,10 @@
   },
   {
     "name": "New Zealand",
+    "names": {
+      "sv": "Nya Zeeland",
+      "fr": "Nouvelle-Zélande"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:New_Zealand_(orthographic_projection).svg",
     "tags": [
       "Oceania",
@@ -1893,6 +2649,10 @@
   },
   {
     "name": "Papua New Guinea",
+    "names": {
+      "sv": "Papua Nya Guinea",
+      "fr": "Papouasie-Nouvelle-Guinée"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Papua_New_Guinea_(orthographic_projection).svg",
     "tags": [
       "Oceania",
@@ -1903,6 +2663,10 @@
   },
   {
     "name": "Kiribati",
+    "names": {
+      "sv": "Kiribati",
+      "fr": "Kiribati"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -1913,6 +2677,10 @@
   },
   {
     "name": "Marshall Islands",
+    "names": {
+      "sv": "Marshallöarna",
+      "fr": "Îles Marshall"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -1923,6 +2691,10 @@
   },
   {
     "name": "Micronesia",
+    "names": {
+      "sv": "Mikronesien",
+      "fr": "Micronésie"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -1933,6 +2705,10 @@
   },
   {
     "name": "Nauru",
+    "names": {
+      "sv": "Nauru",
+      "fr": "Nauru"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:NRU_orthographic.svg",
     "tags": [
       "Oceania",
@@ -1943,6 +2719,10 @@
   },
   {
     "name": "Palau",
+    "names": {
+      "sv": "Palau",
+      "fr": "Palaos"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -1953,6 +2733,10 @@
   },
   {
     "name": "Samoa",
+    "names": {
+      "sv": "Samoa",
+      "fr": "Samoa"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -1963,6 +2747,10 @@
   },
   {
     "name": "Solomon Islands",
+    "names": {
+      "sv": "Salomonöarna",
+      "fr": "Îles Salomon"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -1973,6 +2761,10 @@
   },
   {
     "name": "Tonga",
+    "names": {
+      "sv": "Tonga",
+      "fr": "Tonga"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -1983,6 +2775,10 @@
   },
   {
     "name": "Tuvalu",
+    "names": {
+      "sv": "Tuvalu",
+      "fr": "Tuvalu"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -1993,6 +2789,10 @@
   },
   {
     "name": "Vanuatu",
+    "names": {
+      "sv": "Vanuatu",
+      "fr": "Vanuatu"
+    },
     "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
@@ -2003,6 +2803,10 @@
   },
   {
     "name": "Antarctica",
+    "names": {
+      "sv": "Antarktis",
+      "fr": "Antarctique"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Antarctica_(orthographic_projection).svg",
     "tags": [
       "Island"
@@ -2012,6 +2816,10 @@
   },
   {
     "name": "Puerto Rico",
+    "names": {
+      "sv": "Puerto Rico",
+      "fr": "Porto Rico"
+    },
     "page": "https://commons.wikimedia.org/wiki/File:Puerto_Rico_(orthographic_projection).svg",
     "tags": [
       "Island",

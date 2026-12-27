@@ -55,6 +55,12 @@ npm run build
 npm test
 ```
 
+## Languages
+
+The game is available in English, Swedish and French. It uses the first of the browser's preferred languages that is supported, and falls back to English.
+
+To add a language, add its messages to `src/app/i18n.tsx` and the country names to `names` in `src/app/countries.json`.
+
 ## Release
 
 New versions are released automatically every commit to master, provided that the tests pass.
