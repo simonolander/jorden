@@ -6,7 +6,8 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test": "playwright test"
   },
   "dependencies": {
     "next": "15.3.2",
@@ -14,7 +15,8 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/node": "^20",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "typescript": "^5"

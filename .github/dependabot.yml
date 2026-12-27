@@ -1,0 +1,38 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    # Give compromised or broken releases time to be discovered. Doesn't delay security updates.
+    cooldown:
+      default-days: 7
+    groups:
+      # These have to be updated together, also for major versions
+      react:
+        patterns:
+          - react
+          - react-dom
+          - "@types/react"
+          - "@types/react-dom"
+      # Other major versions get a pull request each
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+    ignore:
+      # Should match the node version in the workflows
+      - dependency-name: "@types/node"
+        update-types:
+          - version-update:semver-major
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns:
+          - "*"

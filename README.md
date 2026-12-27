@@ -45,9 +45,21 @@ npm run build
 
 You will find the artifacts in [out](out).
 
+## Test
+
+The tests run in Firefox and Chromium against the production build:
+
+```bash
+npx playwright install firefox chromium # only needed the first time, and after updating Playwright
+npm run build
+npm test
+```
+
 ## Release
 
-New versions are released automatically every commit to master.
+New versions are released automatically every commit to master, provided that the tests pass.
+
+Dependencies are updated by Dependabot, which opens pull requests monthly.
 
 ## Map Credits
 
