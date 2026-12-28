@@ -133,11 +133,17 @@ test("a theme only asks about its own countries, and keeps going after starting 
         expect(names).toEqual(expect.arrayContaining(await options(page).allTextContents()));
         shown.add((await answer(page, true)).country);
         await expect(page.locator(".score")).toContainText(`${round} out of ${round}`);
-        if (round < names.length) await page.getByRole("button", {name: "Again!"}).click();
+        if (round < names.length) {
+            const again = page.getByRole("button", {name: "Again!"});
+            await expect(again).not.toHaveClass(/finished/);
+            await again.click();
+        }
     }
     expect([...shown].sort()).toEqual([...names].sort());
 
-    await page.getByRole("button", {name: "Finished! Start over?"}).click();
+    const startOver = page.getByRole("button", {name: "Finished! Start over?"});
+    await expect(startOver).toHaveCSS("background-color", "rgb(39, 174, 96)");
+    await startOver.click();
     await expect(themePicker(page)).toHaveValue(theme);
     await expect(options(page)).toHaveCount(4);
     expect(names).toEqual(expect.arrayContaining(await options(page).allTextContents()));

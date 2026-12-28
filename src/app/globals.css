@@ -5,6 +5,7 @@
     --text-color: #2c3e50;
     --button-hover: #2980b9;
     --button-correct: #27ae60;
+    --button-correct-hover: #219150;
     --button-incorrect: #e74c3c;
     --shadow-color: rgba(0, 0, 0, 0.1);
     --border-radius: 8px;
@@ -134,6 +135,14 @@ button.new-game {
 
     &:hover {
         background-color: var(--new-game-hover);
+    }
+
+    &.finished {
+        background-color: var(--button-correct);
+
+        &:hover {
+            background-color: var(--button-correct-hover);
+        }
     }
 }
 

@@ -202,7 +202,7 @@ function Game({language, countries}: {language: Language, countries: Country[]})
                                             </p>
                                         )
                                 }
-                                <button className="new-game" onClick={() => onNewGameClick()} autoFocus>{finished ? text.startOver : text.playAgain}</button>
+                                <button className={`new-game ${finished ? 'finished' : ''}`} onClick={() => onNewGameClick()} autoFocus>{finished ? text.startOver : text.playAgain}</button>
                                 <p className="score">{text.score(score, total)}</p>
                             </>
                         )
