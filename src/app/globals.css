@@ -9,6 +9,7 @@
     --button-incorrect: #e74c3c;
     --shadow-color: rgba(0, 0, 0, 0.1);
     --border-radius: 8px;
+    --button-height: 44px;
     --transition-speed: 0.3s;
     --new-game-button: #f39c12;
     --new-game-hover: #e67e22;
@@ -98,6 +99,9 @@ body {
     @media (orientation: portrait) {
         width: 100%;
         align-items: stretch;
+        /* Always as tall as the four options, so that the map stays put when they are replaced by the answer */
+        justify-content: flex-start;
+        min-height: calc(4 * var(--button-height) + 3 * 16px + 2 * 8px);
     }
 
     @media (orientation: landscape) {
@@ -110,7 +114,8 @@ button {
     background-color: var(--primary-color);
     color: white;
     border: none;
-    padding: 12px 16px;
+    min-height: var(--button-height);
+    padding: 10px 16px;
     border-radius: var(--border-radius);
     font-size: 1rem;
     font-weight: 500;
@@ -226,6 +231,12 @@ button.new-game {
     right: 16px;
     z-index: 1;
 
+    /* Phones in landscape, where the options reach almost to the top of the screen */
+    @media (orientation: landscape) and (height < 500px) {
+        top: 8px;
+        right: 8px;
+    }
+
     > select {
         position: absolute;
         inset: 0;
@@ -248,6 +259,11 @@ button.new-game {
     font-size: 0.9rem;
     white-space: nowrap;
     transition: color 0.1s ease;
+
+    @media (orientation: landscape) and (height < 500px) {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
 
     /* A small arrow pointing down */
     &:after {
