@@ -6,7 +6,7 @@ const nameBySvg = new Map(countries.map(it => [it.svg, it.name]));
 
 const map = (page: Page) => page.locator("img.map");
 const options = (page: Page) => page.locator(".options button");
-const themePicker = (page: Page) => page.locator(".theme-picker");
+const themePicker = (page: Page) => page.locator(".theme-picker select");
 
 async function currentCountry(page: Page): Promise<string> {
     const src = await map(page).getAttribute("src");
@@ -157,6 +157,17 @@ test("changing theme starts a new game", async ({page}) => {
     await themePicker(page).selectOption("");
     await answer(page, true);
     await expect(page.locator(".score")).toContainText("1 out of 1");
+});
+
+test("the theme picker is only as wide as the chosen theme, and shows no count", async ({page}) => {
+    const label = page.locator(".theme-label");
+    await expect(label).toHaveText("All countries");
+    await themePicker(page).selectOption("Southeast Asia");
+    await expect(label).toHaveText("Southeast Asia");
+    const wide = (await themePicker(page).boundingBox())!.width;
+    await themePicker(page).selectOption("Asia");
+    await expect(label).toHaveText("Asia");
+    expect((await themePicker(page).boundingBox())!.width).toBeLessThan(wide);
 });
 
 test("the themes are listed in alphabetical order with their number of countries", async ({page}) => {

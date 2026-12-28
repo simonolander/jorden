@@ -120,17 +120,22 @@ function ThemePicker({language, theme, onChange}: {
         .sort((a, b) => a.name.localeCompare(b.name, language))
 
     return (
-        <select
-            className="theme-picker"
-            aria-label={text.theme}
-            value={theme}
-            onChange={event => onChange(event.target.value)}
-        >
-            <option value="">{text.allCountries} ({countries.length})</option>
-            {themes.map(({tag, count, name}) => (
-                <option key={tag} value={tag}>{name} ({count})</option>
-            ))}
-        </select>
+        <div className="theme-picker">
+            {/* Invisible on top of the label, since a select is as wide as its widest option */}
+            <select
+                aria-label={text.theme}
+                value={theme}
+                onChange={event => onChange(event.target.value)}
+            >
+                <option value="">{text.allCountries} ({countries.length})</option>
+                {themes.map(({tag, count, name}) => (
+                    <option key={tag} value={tag}>{name} ({count})</option>
+                ))}
+            </select>
+            <span className="theme-label" aria-hidden="true">
+                {theme ? getTagName(theme, language) : text.allCountries}
+            </span>
+        </div>
     )
 }
 

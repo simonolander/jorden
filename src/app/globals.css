@@ -216,13 +216,46 @@ button.new-game {
     top: 16px;
     right: 16px;
     z-index: 1;
-    max-width: calc(100vw - 112px); /* Leave room for the GitHub link */
-    padding: 8px 12px;
-    border: 1px solid var(--primary-color);
+
+    > select {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        font-size: 1rem; /* Smaller text makes iOS zoom in when the picker is focused */
+        cursor: pointer;
+    }
+}
+
+.theme-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
     border-radius: var(--border-radius);
     background-color: white;
-    color: var(--text-color);
-    font-family: inherit;
-    font-size: 1rem; /* Smaller text makes iOS zoom in when the picker is focused */
-    cursor: pointer;
+    color: #666;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    transition: color 0.1s ease;
+
+    /* A small arrow pointing down */
+    &:after {
+        content: '';
+        width: 6px;
+        height: 6px;
+        margin-top: -4px;
+        border: solid currentColor;
+        border-width: 0 1.5px 1.5px 0;
+        transform: rotate(45deg);
+    }
+
+    select:hover + &, select:focus-visible + & {
+        color: var(--text-color);
+    }
+
+    select:focus-visible + & {
+        outline: 2px solid var(--primary-color);
+    }
 }
