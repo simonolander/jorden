@@ -5,6 +5,7 @@
     --text-color: #2c3e50;
     --button-hover: #2980b9;
     --button-correct: #27ae60;
+    --button-correct-hover: #219150;
     --button-incorrect: #e74c3c;
     --shadow-color: rgba(0, 0, 0, 0.1);
     --border-radius: 8px;
@@ -135,6 +136,14 @@ button.new-game {
     &:hover {
         background-color: var(--new-game-hover);
     }
+
+    &.finished {
+        background-color: var(--button-correct);
+
+        &:hover {
+            background-color: var(--button-correct-hover);
+        }
+    }
 }
 
 .success-message, .error-message {
@@ -208,5 +217,54 @@ button.new-game {
 
     &:hover {
         opacity: 100%;
+    }
+}
+
+.theme-picker {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 1;
+
+    > select {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        font-size: 1rem; /* Smaller text makes iOS zoom in when the picker is focused */
+        cursor: pointer;
+    }
+}
+
+.theme-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    border-radius: var(--border-radius);
+    background-color: white;
+    color: #666;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    transition: color 0.1s ease;
+
+    /* A small arrow pointing down */
+    &:after {
+        content: '';
+        width: 6px;
+        height: 6px;
+        margin-top: -4px;
+        border: solid currentColor;
+        border-width: 0 1.5px 1.5px 0;
+        transform: rotate(45deg);
+    }
+
+    select:hover + &, select:focus-visible + & {
+        color: var(--text-color);
+    }
+
+    select:focus-visible + & {
+        outline: 2px solid var(--primary-color);
     }
 }

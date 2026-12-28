@@ -8,6 +8,12 @@ The game is available online at [jorden.simonolander.org](https://jorden.simonol
 
 <a href="https://jorden.simonolander.org"><img src="screenshot.jpg"></a>
 
+## Themes
+
+By default the game asks about every country. Choose a theme in the top right corner, such as Africa or Island, to only get questions about those countries. Changing theme starts a new game.
+
+The themes are the `tags` in `src/app/countries.json`. A tag needs at least 6 countries, and its name in the other languages in `tagNames` in `src/app/i18n.tsx`.
+
 ## Getting Started
 
 ### Prerequisites
@@ -59,7 +65,7 @@ npm test
 
 The game is available in English, Swedish and French. It uses the first of the browser's preferred languages that is supported, and falls back to English.
 
-To add a language, add its messages to `src/app/i18n.tsx` and the country names to `names` in `src/app/countries.json`.
+To add a language, add its messages and tag names to `src/app/i18n.tsx` and the country names to `names` in `src/app/countries.json`.
 
 ## Release
 
