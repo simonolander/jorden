@@ -2,6 +2,7 @@ import {expect, test} from "@playwright/test";
 import {readdirSync, readFileSync} from "node:fs";
 import {join} from "node:path";
 import countries from "../src/app/countries.json";
+import {tagNames} from "../src/app/i18n";
 
 const duplicates = (values: string[]) => values.filter((value, index) => values.indexOf(value) !== index);
 
@@ -13,6 +14,12 @@ for (const language of ["sv", "fr"] as const) {
     test(`every country has a unique name in ${language}`, () => {
         expect(countries.filter(it => !it.names[language]?.trim())).toEqual([]);
         expect(duplicates(countries.map(it => it.names[language]))).toEqual([]);
+    });
+
+    test(`every tag has a unique name in ${language}`, () => {
+        const tags = [...new Set(countries.flatMap(it => it.tags))];
+        expect(tags.filter(it => !tagNames[it]?.[language].trim())).toEqual([]);
+        expect(duplicates(tags.map(it => tagNames[it][language]))).toEqual([]);
     });
 }
 

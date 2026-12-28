@@ -1,10 +1,12 @@
 import {expect, type Page, test} from "@playwright/test";
 import countries from "../src/app/countries.json";
+import {tagNames} from "../src/app/i18n";
 
 const nameBySvg = new Map(countries.map(it => [it.svg, it.name]));
 
 const map = (page: Page) => page.locator("img.map");
 const options = (page: Page) => page.locator(".options button");
+const themePicker = (page: Page) => page.locator(".theme-picker");
 
 async function currentCountry(page: Page): Promise<string> {
     const src = await map(page).getAttribute("src");
@@ -120,10 +122,57 @@ test("shows every country until it's guessed correctly, and can then start over"
     await expect(page.getByRole("button", {name: "Again!"})).toBeVisible();
 });
 
+test("a theme only asks about its own countries, and keeps going after starting over", async ({page}) => {
+    const theme = "Microstate";
+    const names = countries.filter(it => it.tags.includes(theme)).map(it => it.name);
+    await page.getByRole("combobox", {name: "Theme"}).selectOption(theme);
+
+    const shown = new Set<string>();
+    for (let round = 1; round <= names.length; round++) {
+        await expect(options(page)).toHaveCount(4);
+        expect(names).toEqual(expect.arrayContaining(await options(page).allTextContents()));
+        shown.add((await answer(page, true)).country);
+        await expect(page.locator(".score")).toContainText(`${round} out of ${round}`);
+        if (round < names.length) await page.getByRole("button", {name: "Again!"}).click();
+    }
+    expect([...shown].sort()).toEqual([...names].sort());
+
+    await page.getByRole("button", {name: "Finished! Start over?"}).click();
+    await expect(themePicker(page)).toHaveValue(theme);
+    await expect(options(page)).toHaveCount(4);
+    expect(names).toEqual(expect.arrayContaining(await options(page).allTextContents()));
+    await answer(page, true);
+    await expect(page.locator(".score")).toContainText("1 out of 1");
+});
+
+test("changing theme starts a new game", async ({page}) => {
+    await expect(themePicker(page)).toHaveValue("");
+    await answer(page, true);
+    await expect(page.locator(".score")).toContainText("1 out of 1");
+
+    await themePicker(page).selectOption("Africa");
+    await answer(page, false);
+    await expect(page.locator(".score")).toContainText("0 out of 1");
+
+    await themePicker(page).selectOption("");
+    await answer(page, true);
+    await expect(page.locator(".score")).toContainText("1 out of 1");
+});
+
+test("the themes are listed in alphabetical order with their number of countries", async ({page}) => {
+    const themes = await themePicker(page).locator("option").allTextContents();
+    expect(themes[0]).toBe(`All countries (${countries.length})`);
+    expect(themes).toHaveLength(1 + new Set(countries.flatMap(it => it.tags)).size);
+    expect(themes).toContain(`Africa (${countries.filter(it => it.tags.includes("Africa")).length})`);
+    expect(themes.slice(1)).toEqual(themes.slice(1).sort((a, b) => a.localeCompare(b, "en")));
+});
+
 const translations = [
     {
         locale: "sv-SE",
         lang: "sv",
+        theme: "Tema",
+        allCountries: "Alla länder",
         alt: "En karta med ett område markerat i grönt",
         correct: (country: string) => `${country}, snyggt!`,
         incorrect: (guess: string, country: string) => `Inte ${guess}, utan ${country}!`,
@@ -133,6 +182,8 @@ const translations = [
     {
         locale: "fr-CA",
         lang: "fr",
+        theme: "Thème",
+        allCountries: "Tous les pays",
         alt: "Une carte avec une région colorée en vert",
         correct: (country: string) => `${country}, bravo !`,
         incorrect: (guess: string, country: string) => `${guess} ? Non, ${country} !`,
@@ -141,7 +192,7 @@ const translations = [
     },
 ] as const;
 
-for (const {locale, lang, alt, correct, incorrect, score, again} of translations) {
+for (const {locale, lang, theme, allCountries, alt, correct, incorrect, score, again} of translations) {
     test.describe(locale, () => {
         test.use({locale});
 
@@ -149,6 +200,10 @@ for (const {locale, lang, alt, correct, incorrect, score, again} of translations
             const translate = (name: string) => countries.find(it => it.name === name)!.names[lang];
             await expect(page.locator("html")).toHaveAttribute("lang", lang);
             await expect(map(page)).toHaveAttribute("alt", alt);
+
+            const picker = page.getByRole("combobox", {name: theme});
+            await expect(picker.locator("option").first()).toHaveText(`${allCountries} (${countries.length})`);
+            await expect(picker.locator("option[value=Africa]")).toContainText(tagNames.Africa[lang]);
 
             const country = translate(await currentCountry(page));
             await options(page).getByText(country, {exact: true}).click();
@@ -194,8 +249,14 @@ for (const [name, width, height] of [
     test(`fits on ${name}`, async ({page}) => {
         await page.setViewportSize({width, height});
         await expect(options(page)).toHaveCount(4);
+        await expect(themePicker(page)).toBeInViewport({ratio: 1});
+        const picker = (await themePicker(page).boundingBox())!;
         for (const element of [map(page), ...await options(page).all()]) {
             await expect(element).toBeInViewport({ratio: 1});
+            const box = (await element.boundingBox())!;
+            const overlaps = box.x < picker.x + picker.width && picker.x < box.x + box.width
+                && box.y < picker.y + picker.height && picker.y < box.y + box.height;
+            expect(overlaps, "the theme picker covers the game").toBe(false);
         }
     });
 }

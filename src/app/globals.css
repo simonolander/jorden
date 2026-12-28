@@ -210,3 +210,19 @@ button.new-game {
         opacity: 100%;
     }
 }
+
+.theme-picker {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 1;
+    max-width: calc(100vw - 112px); /* Leave room for the GitHub link */
+    padding: 8px 12px;
+    border: 1px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    background-color: white;
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 1rem; /* Smaller text makes iOS zoom in when the picker is focused */
+    cursor: pointer;
+}

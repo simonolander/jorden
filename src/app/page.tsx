@@ -2,7 +2,7 @@
 
 import buildInfo from "./build.json"
 import countries from "./countries.json"
-import {type Language, messages, useLanguage} from "./i18n"
+import {type Language, messages, tagNames, useLanguage} from "./i18n"
 import {useEffect, useState} from "react";
 
 const buildDate = new Date(buildInfo.buildTime).toLocaleDateString("sv-SE")
@@ -27,12 +27,21 @@ interface Question {
 
 type History = AnsweredQuestion[]
 
+const countryCountByTag = new Map<string, number>()
+for (const tag of countries.flatMap(it => it.tags)) {
+    countryCountByTag.set(tag, (countryCountByTag.get(tag) ?? 0) + 1)
+}
+
 function getCountryName(country: Country, language: Language): string {
     return language === "en" ? country.name : country.names[language]
 }
 
+function getTagName(tag: string, language: Language): string {
+    return language === "en" ? tag : tagNames[tag][language]
+}
+
 /** Chooses among the countries that haven't been guessed correctly yet. There must be at least one. */
-function chooseRandomCountry(history: History): Country {
+function chooseRandomCountry(countries: Country[], history: History): Country {
     const guessedCountries = new Set(
         history
             .filter(it => it.answer.name === it.question.country.name)
@@ -51,8 +60,9 @@ function shuffle<T>(array: T[]) {
     }
 }
 
-function createRandomQuestion(history: History): Question {
-    const country = chooseRandomCountry(history)
+/** Both the country and the other options are chosen among the given countries. There must be at least 6. */
+function createRandomQuestion(countries: Country[], history: History): Question {
+    const country = chooseRandomCountry(countries, history)
     const tag = country.tags[Math.floor(Math.random() * country.tags.length)]
     const options = [country]
     const candidates = countries.filter(it => it.tags.includes(tag))
@@ -77,6 +87,7 @@ function createRandomQuestion(history: History): Question {
 
 export default function Home() {
     const language = useLanguage()
+    const [theme, setTheme] = useState("") // A tag, or empty for all countries
 
     useEffect(() => {
         if (language) {
@@ -85,13 +96,48 @@ export default function Home() {
     }, [language])
 
     // The language and the random question differ between visitors, so the game can't be prerendered.
-    return language && <Game language={language}/>
+    return language && (
+        <>
+            <ThemePicker language={language} theme={theme} onChange={setTheme}/>
+            {/* The key starts a new game when the theme changes */}
+            <Game
+                key={theme}
+                language={language}
+                countries={theme ? countries.filter(it => it.tags.includes(theme)) : countries}
+            />
+        </>
+    )
 }
 
-function Game({language}: {language: Language}) {
+function ThemePicker({language, theme, onChange}: {
+    language: Language
+    theme: string
+    onChange: (theme: string) => void
+}) {
+    const text = messages[language]
+    const themes = [...countryCountByTag]
+        .map(([tag, count]) => ({tag, count, name: getTagName(tag, language)}))
+        .sort((a, b) => a.name.localeCompare(b.name, language))
+
+    return (
+        <select
+            className="theme-picker"
+            aria-label={text.theme}
+            value={theme}
+            onChange={event => onChange(event.target.value)}
+        >
+            <option value="">{text.allCountries} ({countries.length})</option>
+            {themes.map(({tag, count, name}) => (
+                <option key={tag} value={tag}>{name} ({count})</option>
+            ))}
+        </select>
+    )
+}
+
+function Game({language, countries}: {language: Language, countries: Country[]}) {
     const text = messages[language]
     const [history, setHistory] = useState<History>([])
-    const [question, setQuestion] = useState(() => createRandomQuestion(history))
+    const [question, setQuestion] = useState(() => createRandomQuestion(countries, history))
     const [score, setScore] = useState(0)
     const [total, setTotal] = useState(0)
     const [loading, setLoading] = useState(true)
@@ -111,7 +157,7 @@ function Game({language}: {language: Language}) {
 
     const onNewGameClick = function () {
         const nextHistory = finished ? [] : history
-        const nextQuestion = createRandomQuestion(nextHistory);
+        const nextQuestion = createRandomQuestion(countries, nextHistory);
         if (finished) {
             setHistory(nextHistory)
             setScore(0)
