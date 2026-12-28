@@ -33,12 +33,6 @@ test.beforeEach(async ({page}) => {
         if (message.type() === "error") errors.push(message.text());
     });
 
-    // Most maps are hosted by wikimedia. Stub them, so the tests don't depend on the network.
-    await page.route("https://upload.wikimedia.org/**", route => route.fulfill({
-        contentType: "image/svg+xml",
-        body: '<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"/>',
-    }));
-
     await page.goto("/");
     // The loading class is removed by React, so this also waits for the page to become interactive.
     await expect(map(page)).not.toHaveClass(/loading/);

@@ -73,6 +73,28 @@ The maps used in this project are sourced from:
 
 - [Wikimedia Commons Grey-green orthographic projections maps](https://commons.wikimedia.org/wiki/Grey%E2%80%93green_orthographic_projections_maps)
 - [Observable HQ Draggable SVG World Map](https://observablehq.com/@mikima/draggable-svg-world-map)
-- The maps in [public/maps](public/maps), drawn in the same style from public domain [Natural Earth](https://www.naturalearthdata.com/) data
+- Maps drawn in the same style from public domain [Natural Earth](https://www.naturalearthdata.com/) data
 
-Each map is credited to its individual author as specified in the Wikimedia Commons pages. The full list of authors can be found in the project's `src/app/countries.json` file.
+The maps are stored in [public/maps](public/maps) and have been optimized with [SVGO](https://svgo.dev/) to make them smaller.
+
+Some maps are modified versions of the map of another country, with a different country highlighted:
+
+| Map | Based on |
+|---|---|
+| Afghanistan | Tajikistan |
+| Bangladesh, Bhutan and Nepal | Myanmar |
+| Canada | United States of America |
+| Serbia | Kosovo |
+
+Each map is credited to its individual author as specified in the Wikimedia Commons pages. The author, license and source page of every map can be found in the project's `src/app/countries.json` file.
+
+The maps aren't covered by the license of this project, but by their own, which also apply to the optimized versions:
+
+| License | Terms |
+|---|---|
+| Public domain | No restrictions |
+| CC0 | https://creativecommons.org/publicdomain/zero/1.0/ |
+| CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/ |
+| CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ |
+| CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/ |
+| CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/ |

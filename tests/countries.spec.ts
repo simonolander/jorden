@@ -1,5 +1,5 @@
 import {expect, test} from "@playwright/test";
-import {existsSync} from "node:fs";
+import {readdirSync, readFileSync} from "node:fs";
 import {join} from "node:path";
 import countries from "../src/app/countries.json";
 
@@ -20,17 +20,20 @@ test("maps are unique", () => {
     expect(duplicates(countries.map(it => it.svg))).toEqual([]);
 });
 
-test("every country has a name, author, page and at least one tag", () => {
-    const incomplete = countries.filter(it => !it.name || !it.author || !it.page || it.tags.length === 0);
+test("every country has a name, author, license, page and at least one tag", () => {
+    const incomplete = countries.filter(it => !it.name || !it.author || !it.license || !it.page || it.tags.length === 0);
     expect(incomplete).toEqual([]);
 });
 
-test("every map is either a wikimedia url or an existing file in public", () => {
-    const broken = countries
-        .map(it => it.svg)
-        .filter(svg => !svg.startsWith("https://upload.wikimedia.org/"))
-        .filter(svg => !svg.startsWith("/") || !existsSync(join(__dirname, "..", "public", svg)));
-    expect(broken).toEqual([]);
+test("the maps are exactly the files in public/maps", () => {
+    const files = readdirSync(join(__dirname, "..", "public", "maps")).map(it => `/maps/${it}`);
+    expect(countries.map(it => it.svg).sort()).toEqual(files.sort());
+});
+
+test("every license is described in the README", () => {
+    const readme = readFileSync(join(__dirname, "..", "README.md"), "utf8");
+    const licenses = new Set(countries.map(it => it.license));
+    expect([...licenses].filter(it => !readme.includes(`| ${it} |`))).toEqual([]);
 });
 
 test("every tag has enough countries to choose options from", () => {
