@@ -262,6 +262,7 @@ for (const [name, width, height] of [
     ["an unfolded Samsung Fold", 805, 786],
     ["a phone", 390, 844],
     ["a phone in landscape", 844, 390],
+    ["a small phone in landscape", 667, 320],
 ] as const) {
     test(`fits on ${name}`, async ({page}) => {
         await page.setViewportSize({width, height});
@@ -275,5 +276,20 @@ for (const [name, width, height] of [
                 && box.y < picker.y + picker.height && picker.y < box.y + box.height;
             expect(overlaps, "the theme picker covers the game").toBe(false);
         }
+    });
+}
+
+for (const [name, width, height] of [
+    ["a phone", 390, 844],
+    ["a small phone", 360, 560],
+    ["a phone in landscape", 844, 390],
+] as const) {
+    test(`the map stays put after answering on ${name}`, async ({page}) => {
+        await page.setViewportSize({width, height});
+        await expect(options(page)).toHaveCount(4);
+        const before = await map(page).boundingBox();
+        await answer(page, false);
+        await expect(page.locator(".error-message")).toBeVisible();
+        expect(await map(page).boundingBox()).toEqual(before);
     });
 }
