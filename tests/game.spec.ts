@@ -142,6 +142,8 @@ test("a theme only asks about its own countries, and keeps going after starting 
     expect([...shown].sort()).toEqual([...names].sort());
 
     const startOver = page.getByRole("button", {name: "Finished! Start over?"});
+    // The button may appear under the mouse, which would give it the hover color.
+    await page.mouse.move(0, 0);
     await expect(startOver).toHaveCSS("background-color", "rgb(39, 174, 96)");
     await startOver.click();
     await expect(themePicker(page)).toHaveValue(theme);
@@ -293,3 +295,28 @@ for (const [name, width, height] of [
         expect(await map(page).boundingBox()).toEqual(before);
     });
 }
+
+test("the map stays put after answering when a long name wraps", async ({page}) => {
+    const theme = "Caribbean";
+    const longName = "Saint Vincent and the Grenadines";
+    const names = countries.filter(it => it.tags.includes(theme)).map(it => it.name);
+    expect(names).toContain(longName);
+    await page.setViewportSize({width: 320, height: 568});
+
+    // The first random number of a new game chooses the country, so make it choose the long name.
+    await page.evaluate(first => {
+        let calls = 0;
+        Math.random = () => calls++ === 0 ? first : (calls * 0.618) % 1;
+    }, (names.indexOf(longName) + 0.5) / names.length);
+    await themePicker(page).selectOption(theme);
+
+    const longOption = options(page).getByText(longName, {exact: true});
+    await expect(longOption).toBeVisible();
+    expect((await longOption.boundingBox())!.height, "the long name should wrap").toBeGreaterThan(44);
+    await expect(map(page)).not.toHaveClass(/loading/);
+
+    const before = await map(page).boundingBox();
+    await answer(page, false);
+    await expect(page.locator(".error-message")).toBeVisible();
+    expect(await map(page).boundingBox()).toEqual(before);
+});

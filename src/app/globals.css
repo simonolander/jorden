@@ -99,9 +99,16 @@ body {
     @media (orientation: portrait) {
         width: 100%;
         align-items: stretch;
-        /* Always as tall as the four options, so that the map stays put when they are replaced by the answer */
+        /*
+         * Always as tall as four single-line options, so that the map stays put when they are replaced by the answer.
+         * A fixed height, since long names wrap. They then overflow downwards instead of moving the map.
+         */
         justify-content: flex-start;
-        min-height: calc(4 * var(--button-height) + 3 * 16px + 2 * 8px);
+        height: calc(4 * var(--button-height) + 3 * 16px + 2 * 8px);
+
+        > * {
+            flex-shrink: 0;
+        }
     }
 
     @media (orientation: landscape) {
