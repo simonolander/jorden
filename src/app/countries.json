@@ -1151,12 +1151,12 @@
       "sv": "Kanada",
       "fr": "Canada"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Canada_(orthographic_projection).svg",
+    "page": "https://commons.wikimedia.org/wiki/File:United_States_(orthographic_projection).svg",
     "tags": [
       "North America"
     ],
-    "author": "Ssolbergj",
-    "license": "GFDL",
+    "author": "Ssolbergj, modified",
+    "license": "CC BY 3.0",
     "svg": "/maps/canada.svg"
   },
   {
@@ -2024,14 +2024,14 @@
       "sv": "Afghanistan",
       "fr": "Afghanistan"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Afghanistan_(orthographic_projection).svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tajikistan_(orthographic_projection).svg",
     "tags": [
       "South Asia",
       "Asia",
       "Central Asia"
     ],
-    "author": "Shahid Parvez",
-    "license": "GFDL",
+    "author": "UN, modified",
+    "license": "Public domain",
     "svg": "/maps/afghanistan.svg"
   },
   {
@@ -2040,13 +2040,13 @@
       "sv": "Bangladesh",
       "fr": "Bangladesh"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Bangladesh_(orthographic_projection).svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Myanmar_(orthographic_projection).svg",
     "tags": [
       "South Asia",
       "Asia"
     ],
-    "author": "Ssolbergj",
-    "license": "GFDL",
+    "author": "Valegos Mangenuit, modified",
+    "license": "CC BY-SA 4.0",
     "svg": "/maps/bangladesh.svg"
   },
   {
@@ -2055,13 +2055,13 @@
       "sv": "Bhutan",
       "fr": "Bhoutan"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Bhutan_(orthographic_projection).svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Myanmar_(orthographic_projection).svg",
     "tags": [
       "South Asia",
       "Asia"
     ],
-    "author": "Ssolbergj",
-    "license": "GFDL",
+    "author": "Valegos Mangenuit, modified",
+    "license": "CC BY-SA 4.0",
     "svg": "/maps/bhutan.svg"
   },
   {
@@ -2101,13 +2101,13 @@
       "sv": "Nepal",
       "fr": "Népal"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Nepal_(orthographic_projection).svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Myanmar_(orthographic_projection).svg",
     "tags": [
       "South Asia",
       "Asia"
     ],
-    "author": "Shahid Parvez",
-    "license": "GFDL",
+    "author": "Valegos Mangenuit, modified",
+    "license": "CC BY-SA 4.0",
     "svg": "/maps/nepal.svg"
   },
   {
