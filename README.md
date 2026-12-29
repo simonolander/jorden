@@ -88,15 +88,6 @@ The maps used in this project are sourced from:
 
 The maps are stored in [public/maps](public/maps) and have been optimized with [SVGO](https://svgo.dev/) to make them smaller. Maps that had dark grey land with white borders have been recoloured to light grey land with dark borders, like the others.
 
-Some maps are modified versions of the map of another country, with a different country highlighted:
-
-| Map | Based on |
-|---|---|
-| Afghanistan | Tajikistan |
-| Bangladesh and Nepal | Myanmar |
-| Canada | United States of America |
-| Serbia | Kosovo |
-
 Each map is credited to its individual author as specified in the Wikimedia Commons pages. The author, license and source page of every map can be found in the project's `src/app/countries.json` file.
 
 The maps aren't covered by the license of this project, but by their own, which also apply to the optimized versions:
