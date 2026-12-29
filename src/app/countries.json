@@ -273,13 +273,13 @@
       "sv": "Slovenien",
       "fr": "Slovénie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Slovenia_(orthographic_projection)_gray_and_green_scheme_globe.svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Europe",
       "Europe",
       "Southern Europe"
     ],
-    "author": "DancingPhilosopher",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/slovenia.svg"
   },
@@ -304,13 +304,13 @@
       "sv": "Burundi",
       "fr": "Burundi"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Burundi_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa"
     ],
-    "author": "Spesh531",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/burundi.svg"
   },
   {
@@ -319,14 +319,14 @@
       "sv": "Komorerna",
       "fr": "Comores"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Comoros_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa",
       "Island"
     ],
-    "author": "Spesh531",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/comoros.svg"
   },
   {
@@ -335,13 +335,13 @@
       "sv": "Djibouti",
       "fr": "Djibouti"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Djibouti_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa"
     ],
-    "author": "Ninrouter",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/djibouti.svg"
   },
   {
@@ -395,14 +395,14 @@
       "sv": "Madagaskar",
       "fr": "Madagascar"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Madagascar_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa",
       "Island"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/madagascar.svg"
   },
   {
@@ -426,14 +426,14 @@
       "sv": "Mauritius",
       "fr": "Maurice"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Mauritius_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa",
       "Island"
     ],
-    "author": "Yashveer Poonit",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/mauritius.svg"
   },
   {
@@ -442,13 +442,13 @@
       "sv": "Mayotte",
       "fr": "Mayotte"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Mayotte_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa",
       "Island"
     ],
-    "author": "Damouns",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/mayotte.svg"
   },
@@ -518,13 +518,13 @@
       "sv": "Rwanda",
       "fr": "Rwanda"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Rwanda_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa"
     ],
-    "author": "M.Bitton",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/rwanda.svg"
   },
   {
@@ -549,13 +549,13 @@
       "sv": "Lesotho",
       "fr": "Lesotho"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Lesotho_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southern Africa",
       "Africa"
     ],
-    "author": "Flappiefh",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/lesotho.svg"
   },
   {
@@ -639,13 +639,13 @@
       "sv": "Eswatini",
       "fr": "Eswatini"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Eswatini_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southern Africa",
       "Africa"
     ],
-    "author": "M.Bitton",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/eswatini.svg"
   },
   {
@@ -774,13 +774,13 @@
       "sv": "Ekvatorialguinea",
       "fr": "Guinée équatoriale"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Equatorial_Guinea_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central Africa",
       "Africa"
     ],
-    "author": "M.Bitton",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/equatorial-guinea.svg"
   },
   {
@@ -925,14 +925,14 @@
       "sv": "Kap Verde",
       "fr": "Cap-Vert"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Cape_Verde_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Africa",
       "Africa",
       "Island"
     ],
-    "author": "Waldyrious",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/cape-verde.svg"
   },
   {
@@ -1208,13 +1208,13 @@
       "sv": "El Salvador",
       "fr": "Salvador"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Orthographic_Map_of_El_Salvador.svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central America",
       "North America"
     ],
-    "author": "AngelChavezCo",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/el-salvador.svg"
   },
   {
@@ -1283,13 +1283,13 @@
       "sv": "Belize",
       "fr": "Belize"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:BLZ_orthographic.svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central America",
       "North America"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/belize.svg"
   },
   {
@@ -1346,14 +1346,14 @@
       "sv": "Haiti",
       "fr": "Haïti"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Haiti_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
       "Island",
       "Caribbean"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/haiti.svg"
   },
   {
@@ -1562,12 +1562,12 @@
       "sv": "Colombia",
       "fr": "Colombie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Colombia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/colombia.svg"
   },
   {
@@ -1703,14 +1703,14 @@
       "sv": "Japan",
       "fr": "Japon"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Japan_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "East Asia",
       "Asia",
       "Island"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/japan.svg"
   },
   {
@@ -1855,14 +1855,14 @@
       "sv": "Indonesien",
       "fr": "Indonésie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Indonesia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southeast Asia",
       "Asia",
       "Island"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/indonesia.svg"
   },
   {
@@ -1871,13 +1871,13 @@
       "sv": "Malaysia",
       "fr": "Malaisie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Malaysia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southeast Asia",
       "Asia"
     ],
-    "author": "Mr Ikan",
-    "license": "CC BY 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/malaysia.svg"
   },
   {
@@ -1917,13 +1917,13 @@
       "sv": "Brunei",
       "fr": "Brunei"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Brunei_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southeast Asia",
       "Asia"
     ],
-    "author": "JustJamesHere",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/brunei.svg"
   },
   {
@@ -1977,14 +1977,14 @@
       "sv": "Singapore",
       "fr": "Singapour"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Southeast Asia",
       "Asia",
       "Island"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, Urban Redevelopment Authority, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/singapore.svg"
   },
   {
@@ -2085,14 +2085,14 @@
       "sv": "Maldiverna",
       "fr": "Maldives"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Maldives_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South Asia",
       "Asia",
       "Island"
     ],
-    "author": "Shahid parvez",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/maldives.svg"
   },
   {
@@ -2368,13 +2368,13 @@
       "sv": "Albanien",
       "fr": "Albanie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Albania_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Eastern Europe",
       "Southern Europe"
     ],
-    "author": "Marcos Elias de Oliveira Júnior",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/albania.svg"
   },
@@ -2399,13 +2399,13 @@
       "sv": "Belgien",
       "fr": "Belgique"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Belgium_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Western Europe"
     ],
-    "author": "Rob",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/belgium.svg"
   },
   {
@@ -2568,13 +2568,13 @@
       "sv": "Kuwait",
       "fr": "Koweït"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:KWT_orthographic.svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/kuwait.svg"
   },
   {
@@ -2598,13 +2598,13 @@
       "sv": "Qatar",
       "fr": "Qatar"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:QAT_orthographic.svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/qatar.svg"
   },
   {
@@ -2644,13 +2644,13 @@
       "sv": "Nordmakedonien",
       "fr": "Macédoine du Nord"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:North_Macedonia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Eastern Europe",
       "Southern Europe"
     ],
-    "author": "MacedonianBoy",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/north-macedonia.svg"
   },
@@ -2660,13 +2660,13 @@
       "sv": "Montenegro",
       "fr": "Monténégro"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Montenegro_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Eastern Europe",
       "Southern Europe"
     ],
-    "author": "Marcos Elias de Oliveira Júnior",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/montenegro.svg"
   },
