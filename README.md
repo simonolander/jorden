@@ -81,6 +81,10 @@ The maps used in this project are sourced from:
 - [Observable HQ Draggable SVG World Map](https://observablehq.com/@mikima/draggable-svg-world-map)
 - Maps drawn in the same style from public domain [Natural Earth](https://www.naturalearthdata.com/) data
 - The zoomed in part of the map of Singapore is drawn from [geoBoundaries](https://www.geoboundaries.org) data (Urban Redevelopment Authority and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL)
+- The zoomed in parts of the maps of some other small countries are also drawn from geoBoundaries data:
+  - Comoros, Grenada, Liechtenstein, Marshall Islands, Mauritius, Monaco, Palau, Samoa, San Marino and Tuvalu (© OpenStreetMap contributors, ODbL)
+  - Andorra, Malta, Saint Lucia and Vatican City (Wikimedia Commons, public domain), Dominica (Wikimedia Commons, CC BY 2.5) and Mayotte (Copernicus Sentinel-2, CC BY 4.0)
+- The French borders around Andorra and Monaco are from [IGN Admin Express](https://github.com/gregoiredavid/france-geojson) (Licence Ouverte), and the Swiss border around Liechtenstein is from [swisstopo](https://www.swisstopo.admin.ch)
 
 The maps are stored in [public/maps](public/maps) and have been optimized with [SVGO](https://svgo.dev/) to make them smaller. Maps that had dark grey land with white borders have been recoloured to light grey land with dark borders, like the others.
 
@@ -89,7 +93,7 @@ Some maps are modified versions of the map of another country, with a different 
 | Map | Based on |
 |---|---|
 | Afghanistan | Tajikistan |
-| Bangladesh, Bhutan and Nepal | Myanmar |
+| Bangladesh and Nepal | Myanmar |
 | Canada | United States of America |
 | Serbia | Kosovo |
 
@@ -102,6 +106,8 @@ The maps aren't covered by the license of this project, but by their own, which 
 | Public domain | No restrictions |
 | ODbL 1.0 | https://opendatacommons.org/licenses/odbl/1-0/ |
 | CC0 | https://creativecommons.org/publicdomain/zero/1.0/ |
+| Licence Ouverte 1.0 | https://www.etalab.gouv.fr/licence-ouverte-open-licence |
+| CC BY 2.5 | https://creativecommons.org/licenses/by/2.5/ |
 | CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/ |
 | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ |
 | CC BY-SA 3.0 | https://creativecommons.org/licenses/by-sa/3.0/ |
