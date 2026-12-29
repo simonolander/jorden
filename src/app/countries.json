@@ -395,14 +395,14 @@
       "sv": "Madagaskar",
       "fr": "Madagascar"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Madagascar_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa",
       "Island"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/madagascar.svg"
   },
   {
@@ -1562,12 +1562,12 @@
       "sv": "Colombia",
       "fr": "Colombie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Colombia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/colombia.svg"
   },
   {
@@ -1703,14 +1703,14 @@
       "sv": "Japan",
       "fr": "Japon"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Japan_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "East Asia",
       "Asia",
       "Island"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/japan.svg"
   },
   {
@@ -1855,14 +1855,14 @@
       "sv": "Indonesien",
       "fr": "Indonésie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Indonesia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southeast Asia",
       "Asia",
       "Island"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/indonesia.svg"
   },
   {
@@ -1871,13 +1871,13 @@
       "sv": "Malaysia",
       "fr": "Malaisie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Malaysia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southeast Asia",
       "Asia"
     ],
-    "author": "Mr Ikan",
-    "license": "CC BY 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/malaysia.svg"
   },
   {
