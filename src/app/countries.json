@@ -50,7 +50,7 @@
       "sv": "Malta",
       "fr": "Malte"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Western Europe",
       "Europe",
@@ -58,7 +58,7 @@
       "Southern Europe",
       "Microstate"
     ],
-    "author": "Natural Earth",
+    "author": "geoBoundaries, Wikimedia Commons, Natural Earth",
     "license": "Public domain",
     "svg": "/maps/malta.svg"
   },
@@ -68,15 +68,15 @@
       "sv": "San Marino",
       "fr": "Saint-Marin"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Western Europe",
       "Europe",
       "Southern Europe",
       "Microstate"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/san-marino.svg"
   },
   {
@@ -85,14 +85,14 @@
       "sv": "Vatikanstaten",
       "fr": "Vatican"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Western Europe",
       "Europe",
       "Southern Europe",
       "Microstate"
     ],
-    "author": "Natural Earth",
+    "author": "geoBoundaries, Wikimedia Commons, Natural Earth",
     "license": "Public domain",
     "svg": "/maps/vatican-city.svg"
   },
@@ -102,15 +102,15 @@
       "sv": "Andorra",
       "fr": "Andorre"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Western Europe",
       "Europe",
       "Southern Europe",
       "Microstate"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, IGN Admin Express, Natural Earth",
+    "license": "Licence Ouverte 1.0",
     "svg": "/maps/andorra.svg"
   },
   {
@@ -150,14 +150,14 @@
       "sv": "Liechtenstein",
       "fr": "Liechtenstein"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Western Europe",
       "Europe",
       "Microstate"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, swisstopo, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/liechtenstein.svg"
   },
   {
@@ -181,14 +181,14 @@
       "sv": "Monaco",
       "fr": "Monaco"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Western Europe",
       "Europe",
       "Microstate"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, IGN Admin Express, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/monaco.svg"
   },
   {
@@ -319,14 +319,14 @@
       "sv": "Komorerna",
       "fr": "Comores"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Eastern Africa",
       "Africa",
       "Island"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/comoros.svg"
   },
   {
@@ -426,14 +426,14 @@
       "sv": "Mauritius",
       "fr": "Maurice"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Eastern Africa",
       "Africa",
       "Island"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/mauritius.svg"
   },
   {
@@ -442,14 +442,14 @@
       "sv": "Mayotte",
       "fr": "Mayotte"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Eastern Africa",
       "Africa",
       "Island"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, Copernicus Sentinel-2, Natural Earth",
+    "license": "CC BY 4.0",
     "svg": "/maps/mayotte.svg"
   },
   {
@@ -1106,13 +1106,13 @@
       "sv": "Guinea-Bissau",
       "fr": "Guinée-Bissau"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Guinea-Bissau_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Africa",
       "Africa"
     ],
-    "author": "M.Bitton",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/guinea-bissau.svg"
   },
   {
@@ -1426,14 +1426,14 @@
       "sv": "Dominica",
       "fr": "Dominique"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "North America",
       "Island",
       "Caribbean"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, Wikimedia Commons, Natural Earth",
+    "license": "CC BY 2.5",
     "svg": "/maps/dominica.svg"
   },
   {
@@ -1442,14 +1442,14 @@
       "sv": "Grenada",
       "fr": "Grenade"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "North America",
       "Island",
       "Caribbean"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/grenada.svg"
   },
   {
@@ -1474,13 +1474,13 @@
       "sv": "Saint Lucia",
       "fr": "Sainte-Lucie"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "North America",
       "Island",
       "Caribbean"
     ],
-    "author": "Natural Earth",
+    "author": "geoBoundaries, Wikimedia Commons, Natural Earth",
     "license": "Public domain",
     "svg": "/maps/saint-lucia.svg"
   },
@@ -1764,14 +1764,14 @@
       "sv": "Taiwan",
       "fr": "Taïwan"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Taiwan_(orthographic_projection;_southeast_Asia_centered).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "East Asia",
       "Asia",
       "Island"
     ],
-    "author": "Rob984",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/taiwan.svg"
   },
   {
@@ -2055,13 +2055,13 @@
       "sv": "Bhutan",
       "fr": "Bhoutan"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Myanmar_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South Asia",
       "Asia"
     ],
-    "author": "Valegos Mangenuit, modified",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/bhutan.svg"
   },
   {
@@ -2228,13 +2228,13 @@
       "sv": "Israel",
       "fr": "Israël"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Israel_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "Sammy pompon",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/israel.svg"
   },
   {
@@ -2460,12 +2460,12 @@
       "sv": "Danmark",
       "fr": "Danemark"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Denmark_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Northern Europe"
     ],
-    "author": "Scouten",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/denmark.svg"
   },
@@ -2676,13 +2676,13 @@
       "sv": "Nederländerna",
       "fr": "Pays-Bas"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Netherlands_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Western Europe"
     ],
-    "author": "Rob",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/netherlands.svg"
   },
   {
@@ -2815,12 +2815,12 @@
       "sv": "Schweiz",
       "fr": "Suisse"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Switzerland_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Western Europe"
     ],
-    "author": "Marcos Elias de Oliveira Júnior",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/switzerland.svg"
   },
@@ -2861,13 +2861,13 @@
       "sv": "Fiji",
       "fr": "Fidji"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Fiji_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
       "Island",
       "Pacific Islands"
     ],
-    "author": "Gringer",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/fiji.svg"
   },
@@ -2924,14 +2924,14 @@
       "sv": "Marshallöarna",
       "fr": "Îles Marshall"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Oceania",
       "Island",
       "Pacific Islands"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/marshall-islands.svg"
   },
   {
@@ -2972,14 +2972,14 @@
       "sv": "Palau",
       "fr": "Palaos"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Oceania",
       "Island",
       "Pacific Islands"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/palau.svg"
   },
   {
@@ -2988,14 +2988,14 @@
       "sv": "Samoa",
       "fr": "Samoa"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Oceania",
       "Island",
       "Pacific Islands"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/samoa.svg"
   },
   {
@@ -3036,14 +3036,14 @@
       "sv": "Tuvalu",
       "fr": "Tuvalu"
     },
-    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "page": "https://www.geoboundaries.org",
     "tags": [
       "Oceania",
       "Island",
       "Pacific Islands"
     ],
-    "author": "Natural Earth",
-    "license": "Public domain",
+    "author": "geoBoundaries, OpenStreetMap contributors, Natural Earth",
+    "license": "ODbL 1.0",
     "svg": "/maps/tuvalu.svg"
   },
   {
