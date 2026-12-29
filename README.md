@@ -80,6 +80,7 @@ The maps used in this project are sourced from:
 - [Wikimedia Commons Grey-green orthographic projections maps](https://commons.wikimedia.org/wiki/Grey%E2%80%93green_orthographic_projections_maps)
 - [Observable HQ Draggable SVG World Map](https://observablehq.com/@mikima/draggable-svg-world-map)
 - Maps drawn in the same style from public domain [Natural Earth](https://www.naturalearthdata.com/) data
+- The zoomed in part of the map of Singapore is drawn from [geoBoundaries](https://www.geoboundaries.org) data (Urban Redevelopment Authority and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL)
 
 The maps are stored in [public/maps](public/maps) and have been optimized with [SVGO](https://svgo.dev/) to make them smaller.
 
@@ -99,6 +100,7 @@ The maps aren't covered by the license of this project, but by their own, which 
 | License | Terms |
 |---|---|
 | Public domain | No restrictions |
+| ODbL 1.0 | https://opendatacommons.org/licenses/odbl/1-0/ |
 | CC0 | https://creativecommons.org/publicdomain/zero/1.0/ |
 | CC BY 3.0 | https://creativecommons.org/licenses/by/3.0/ |
 | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/ |
