@@ -488,13 +488,13 @@
       "sv": "Somalia",
       "fr": "Somalie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Somalia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Eastern Africa",
       "Africa"
     ],
-    "author": "The Emirr",
-    "license": "CC BY 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/somalia.svg"
   },
   {
@@ -579,12 +579,12 @@
       "sv": "Zambia",
       "fr": "Zambie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Zambia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southern Africa",
       "Africa"
     ],
-    "author": "Marcos Elias de Oliveira Júnior",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/zambia.svg"
   },
@@ -609,12 +609,12 @@
       "sv": "Botswana",
       "fr": "Botswana"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Botswana_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southern Africa",
       "Africa"
     ],
-    "author": "L'Américain",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/botswana.svg"
   },
@@ -699,12 +699,12 @@
       "sv": "Tchad",
       "fr": "Tchad"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Chad_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central Africa",
       "Africa"
     ],
-    "author": "Everest700",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/chad.svg"
   },
@@ -744,12 +744,12 @@
       "sv": "Gabon",
       "fr": "Gabon"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Gabon_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central Africa",
       "Africa"
     ],
-    "author": "MSClaudiu",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/gabon.svg"
   },
@@ -759,13 +759,13 @@
       "sv": "Sydsudan",
       "fr": "Soudan du Sud"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:South_Sudan_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Africa",
       "Eastern Africa"
     ],
-    "author": "Spesh531",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/south-sudan.svg"
   },
   {
@@ -805,12 +805,12 @@
       "sv": "Algeriet",
       "fr": "Algérie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Algeria_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Northern Africa",
       "Africa"
     ],
-    "author": "L'Américain",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/algeria.svg"
   },
@@ -820,13 +820,13 @@
       "sv": "Egypten",
       "fr": "Égypte"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Egypt_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Northern Africa",
       "Africa"
     ],
-    "author": "Martin23230",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/egypt.svg"
   },
   {
@@ -835,13 +835,13 @@
       "sv": "Libyen",
       "fr": "Libye"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Libya_(Libya_centered;_orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Northern Africa",
       "Africa"
     ],
-    "author": "Rob984",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/libya.svg"
   },
   {
@@ -865,13 +865,13 @@
       "sv": "Sudan",
       "fr": "Soudan"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Sudan_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Northern Africa",
       "Africa"
     ],
-    "author": "Keepscases",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/sudan.svg"
   },
   {
@@ -880,13 +880,13 @@
       "sv": "Tunisien",
       "fr": "Tunisie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Tunisia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Northern Africa",
       "Africa"
     ],
-    "author": "YassineMrabet",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/tunisia.svg"
   },
   {
@@ -895,13 +895,13 @@
       "sv": "Benin",
       "fr": "Bénin"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Benin_(orthographic_projection_with_inset).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Africa",
       "Africa"
     ],
-    "author": "Flappiefh",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/benin.svg"
   },
   {
@@ -956,13 +956,13 @@
       "sv": "Gambia",
       "fr": "Gambie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Gambia_(orthographic_projection_with_inset).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Africa",
       "Africa"
     ],
-    "author": "Flappiefh",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/gambia.svg"
   },
   {
@@ -1001,13 +1001,13 @@
       "sv": "Liberia",
       "fr": "Liberia"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Liberia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Africa",
       "Africa"
     ],
-    "author": "Martin23230",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/liberia.svg"
   },
   {
@@ -1076,13 +1076,13 @@
       "sv": "Senegal",
       "fr": "Sénégal"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Senegal_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Africa",
       "Africa"
     ],
-    "author": "Flappiefh",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/senegal.svg"
   },
   {
@@ -1091,12 +1091,12 @@
       "sv": "Sierra Leone",
       "fr": "Sierra Leone"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Sierra_Leone_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Africa",
       "Africa"
     ],
-    "author": "Marcos Elias de Oliveira Júnior",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/sierra-leone.svg"
   },
@@ -1179,12 +1179,12 @@
       "sv": "Mexiko",
       "fr": "Mexique"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Mexico_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America"
     ],
-    "author": "Ssolbergj",
-    "license": "CC BY 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/mexico.svg"
   },
   {
@@ -1223,13 +1223,13 @@
       "sv": "Honduras",
       "fr": "Honduras"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Honduras_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central America",
       "North America"
     ],
-    "author": "Ssolbergj",
-    "license": "CC BY 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/honduras.svg"
   },
   {
@@ -1238,13 +1238,13 @@
       "sv": "Nicaragua",
       "fr": "Nicaragua"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Nicaragua_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central America",
       "North America"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/nicaragua.svg"
   },
   {
@@ -1253,13 +1253,13 @@
       "sv": "Costa Rica",
       "fr": "Costa Rica"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Costa_Rica_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central America",
       "North America"
     ],
-    "author": "Keepscases",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/costa-rica.svg"
   },
   {
@@ -1268,13 +1268,13 @@
       "sv": "Panama",
       "fr": "Panama"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Panama_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central America",
       "North America"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/panama.svg"
   },
   {
@@ -1314,14 +1314,14 @@
       "sv": "Kuba",
       "fr": "Cuba"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Cuba_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
       "Island",
       "Caribbean"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/cuba.svg"
   },
   {
@@ -1330,14 +1330,14 @@
       "sv": "Dominikanska republiken",
       "fr": "République dominicaine"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Dominican_Republic_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "North America",
       "Island",
       "Caribbean"
     ],
-    "author": "L'Américain",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/dominican-republic.svg"
   },
   {
@@ -1520,12 +1520,12 @@
       "sv": "Bolivia",
       "fr": "Bolivie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Bolivia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/bolivia.svg"
   },
   {
@@ -1534,12 +1534,12 @@
       "sv": "Brasilien",
       "fr": "Brésil"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Brazil_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Ssolbergj",
-    "license": "CC BY 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/brazil.svg"
   },
   {
@@ -1576,12 +1576,12 @@
       "sv": "Ecuador",
       "fr": "Équateur"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Ecuador_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/ecuador.svg"
   },
   {
@@ -1590,11 +1590,11 @@
       "sv": "Franska Guyana",
       "fr": "Guyane française"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:French_Guiana_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "L'Américain",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/french-guiana.svg"
   },
@@ -1604,12 +1604,12 @@
       "sv": "Guyana",
       "fr": "Guyana"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Guyana_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/guyana.svg"
   },
   {
@@ -1618,12 +1618,12 @@
       "sv": "Paraguay",
       "fr": "Paraguay"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Paraguay_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Ssolbergj",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/paraguay.svg"
   },
   {
@@ -1632,12 +1632,12 @@
       "sv": "Peru",
       "fr": "Pérou"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Peru_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/peru.svg"
   },
   {
@@ -1646,11 +1646,11 @@
       "sv": "Surinam",
       "fr": "Suriname"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Suriname_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Artwin",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/suriname.svg"
   },
@@ -1660,12 +1660,12 @@
       "sv": "Uruguay",
       "fr": "Uruguay"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Uruguay_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/uruguay.svg"
   },
   {
@@ -1674,12 +1674,12 @@
       "sv": "Venezuela",
       "fr": "Venezuela"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Venezuela_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South America"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/venezuela.svg"
   },
   {
@@ -1688,13 +1688,13 @@
       "sv": "Kina",
       "fr": "Chine"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:People%27s_Republic_of_China_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "East Asia",
       "Asia"
     ],
-    "author": "Ssolbergj",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/china.svg"
   },
   {
@@ -1734,13 +1734,13 @@
       "sv": "Nordkorea",
       "fr": "Corée du Nord"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:North_Korea_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "East Asia",
       "Asia"
     ],
-    "author": "ASDFGHJ",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/north-korea.svg"
   },
   {
@@ -1749,13 +1749,13 @@
       "sv": "Sydkorea",
       "fr": "Corée du Sud"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:South_Korea_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "East Asia",
       "Asia"
     ],
-    "author": "Ksiom",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/south-korea.svg"
   },
   {
@@ -1825,13 +1825,13 @@
       "sv": "Uzbekistan",
       "fr": "Ouzbékistan"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD_%D0%BD%D0%B0_%D0%B3%D0%BB%D0%BE%D0%B1%D1%83%D1%81%D0%B5.svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Central Asia",
       "Asia"
     ],
-    "author": "Семён Владимирович",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/uzbekistan.svg"
   },
   {
@@ -1886,14 +1886,14 @@
       "sv": "Filippinerna",
       "fr": "Philippines"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Philippines_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southeast Asia",
       "Asia",
       "Island"
     ],
-    "author": "Addicted04",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/philippines.svg"
   },
   {
@@ -2009,13 +2009,13 @@
       "sv": "Vietnam",
       "fr": "Vietnam"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Vietnam_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Southeast Asia",
       "Asia"
     ],
-    "author": "Anewplayer",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/vietnam.svg"
   },
   {
@@ -2070,13 +2070,13 @@
       "sv": "Indien",
       "fr": "Inde"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:India_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South Asia",
       "Asia"
     ],
-    "author": "Ssolbergj",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/india.svg"
   },
   {
@@ -2131,14 +2131,14 @@
       "sv": "Sri Lanka",
       "fr": "Sri Lanka"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "South Asia",
       "Asia",
       "Island"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/sri-lanka.svg"
   },
   {
@@ -2147,15 +2147,15 @@
       "sv": "Georgien",
       "fr": "Géorgie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Georgia_(orthographic--projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia",
       "Eastern Europe",
       "Europe"
     ],
-    "author": "Giorgi Balakhadze",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/georgia.svg"
   },
   {
@@ -2181,15 +2181,15 @@
       "sv": "Azerbajdzjan",
       "fr": "Azerbaïdjan"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Azerbaijan_orthographic_projection.svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia",
       "Eastern Europe",
       "Europe"
     ],
-    "author": "Hogweard",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/azerbaijan.svg"
   },
   {
@@ -2213,13 +2213,13 @@
       "sv": "Irak",
       "fr": "Irak"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Iraq_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "The Emirr",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/iraq.svg"
   },
   {
@@ -2243,13 +2243,13 @@
       "sv": "Jordanien",
       "fr": "Jordanie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Jordan_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "Rob984",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/jordan.svg"
   },
   {
@@ -2258,13 +2258,13 @@
       "sv": "Saudiarabien",
       "fr": "Arabie saoudite"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Saudi_Arabia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "Keepscases",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/saudi-arabia.svg"
   },
   {
@@ -2303,13 +2303,13 @@
       "sv": "Libanon",
       "fr": "Liban"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Lebanon_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "Eli",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/lebanon.svg"
   },
   {
@@ -2335,13 +2335,13 @@
       "sv": "Förenade Arabemiraten",
       "fr": "Émirats arabes unis"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:United_Arab_Emirates_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "NuclearVacuum",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/united-arab-emirates.svg"
   },
   {
@@ -2384,13 +2384,13 @@
       "sv": "Belarus",
       "fr": "Biélorussie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Belarus_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Eastern Europe"
     ],
-    "author": "Rob984",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/belarus.svg"
   },
   {
@@ -2430,13 +2430,13 @@
       "sv": "Bulgarien",
       "fr": "Bulgarie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Bulgaria_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Eastern Europe"
     ],
-    "author": "Matankic",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/bulgaria.svg"
   },
   {
@@ -2520,14 +2520,14 @@
       "sv": "Island",
       "fr": "Islande"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Iceland_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Island",
       "Northern Europe"
     ],
-    "author": "Ninrouter",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/iceland.svg"
   },
   {
@@ -2583,13 +2583,13 @@
       "sv": "Oman",
       "fr": "Oman"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Oman_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "L'Américain",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/oman.svg"
   },
   {
@@ -2613,12 +2613,12 @@
       "sv": "Jemen",
       "fr": "Yémen"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Yemen_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Western Asia",
       "Asia"
     ],
-    "author": "L'Américain",
+    "author": "Natural Earth",
     "license": "Public domain",
     "svg": "/maps/yemen.svg"
   },
@@ -2628,14 +2628,14 @@
       "sv": "Kosovo",
       "fr": "Kosovo"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Kosovo_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Eastern Europe",
       "Southern Europe"
     ],
-    "author": "Matankic",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/kosovo.svg"
   },
   {
@@ -2830,14 +2830,14 @@
       "sv": "Storbritannien",
       "fr": "Royaume-Uni"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:United_Kingdom_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Europe",
       "Island",
       "Western Europe"
     ],
-    "author": "Rob984",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/united-kingdom.svg"
   },
   {
@@ -2846,13 +2846,13 @@
       "sv": "Australien",
       "fr": "Australie"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Australia_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
       "Island"
     ],
-    "author": "Aquarius",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/australia.svg"
   },
   {
@@ -2877,13 +2877,13 @@
       "sv": "Nya Zeeland",
       "fr": "Nouvelle-Zélande"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:New_Zealand_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
       "Island"
     ],
-    "author": "Connormah",
-    "license": "CC BY-SA 3.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/new-zealand.svg"
   },
   {
@@ -2892,14 +2892,14 @@
       "sv": "Papua Nya Guinea",
       "fr": "Papouasie-Nouvelle-Guinée"
     },
-    "page": "https://commons.wikimedia.org/wiki/File:Papua_New_Guinea_(orthographic_projection).svg",
+    "page": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
     "tags": [
       "Oceania",
       "Island",
       "Pacific Islands"
     ],
-    "author": "Zuanzuanfuwa",
-    "license": "CC BY-SA 4.0",
+    "author": "Natural Earth",
+    "license": "Public domain",
     "svg": "/maps/papua-new-guinea.svg"
   },
   {
