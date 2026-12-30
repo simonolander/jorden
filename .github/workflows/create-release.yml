@@ -40,10 +40,11 @@ jobs:
     - name: Build bundle
       run: npm run build
 
+    # Without a cache time, CloudFront keeps serving the old files for up to 24 hours
     - name: Upload bundle to S3
       uses: jakejarvis/s3-sync-action@v0.5.1
       with:
-        args: --delete --storage-class=REDUCED_REDUNDANCY
+        args: --delete --storage-class=REDUCED_REDUNDANCY --cache-control=max-age=300
       env:
         AWS_S3_BUCKET: ${{ secrets.AWS_S3_BUCKET }}
         AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
