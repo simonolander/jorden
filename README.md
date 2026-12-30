@@ -12,7 +12,7 @@ The game is available online at [jorden.simonolander.org](https://jorden.simonol
 
 By default the game asks about every country. Choose a theme in the top right corner, such as Africa or Island, to only get questions about those countries. Changing theme starts a new game.
 
-The themes are the `tags` in `src/app/countries.json`. A tag needs at least 6 countries, and its name in the other languages in `tagNames` in `src/app/i18n.tsx`.
+The themes are the `tags` in `src/app/countries.json`. A tag needs at least 6 countries, its name in the other languages in `tagNames` in `src/app/i18n.tsx`, and a group in `src/app/themes.ts`.
 
 ## Getting Started
 

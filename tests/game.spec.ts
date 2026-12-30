@@ -1,6 +1,7 @@
 import {expect, type Page, test} from "@playwright/test";
 import countries from "../src/app/countries.json";
 import {tagNames} from "../src/app/i18n";
+import {themeGroups} from "../src/app/themes";
 
 const nameBySvg = new Map(countries.map(it => [it.svg, it.name]));
 
@@ -178,12 +179,17 @@ test("the theme picker is only as wide as the chosen theme, and shows no count",
     expect((await themePicker(page).boundingBox())!.width).toBeLessThan(wide);
 });
 
-test("the themes are listed in alphabetical order with their number of countries", async ({page}) => {
+test("the themes are grouped by continent with their number of countries", async ({page}) => {
     const themes = await themePicker(page).locator("option").allTextContents();
     expect(themes[0]).toBe(`All countries (${countries.length})`);
     expect(themes).toHaveLength(1 + new Set(countries.flatMap(it => it.tags)).size);
     expect(themes).toContain(`Africa (${countries.filter(it => it.tags.includes("Africa")).length})`);
-    expect(themes.slice(1)).toEqual(themes.slice(1).sort((a, b) => a.localeCompare(b, "en")));
+
+    const groups = themePicker(page).locator("optgroup");
+    expect(await groups.evaluateAll(all => all.map(it => (it as HTMLOptGroupElement).label)))
+        .toEqual(["Africa", "Americas", "Asia", "Europe", "Oceania", "Other"]);
+    const values = await themePicker(page).locator("optgroup option").evaluateAll(all => all.map(it => (it as HTMLOptionElement).value));
+    expect(values).toEqual(themeGroups.flatMap(it => it.tags));
 });
 
 const translations = [
@@ -192,6 +198,7 @@ const translations = [
         lang: "sv",
         theme: "Tema",
         allCountries: "Alla länder",
+        groups: ["Afrika", "Amerika", "Asien", "Europa", "Oceanien", "Övrigt"],
         alt: "En karta med ett område markerat i grönt",
         correct: (country: string) => `${country}, snyggt!`,
         incorrect: (guess: string, country: string) => `Inte ${guess}, utan ${country}!`,
@@ -203,6 +210,7 @@ const translations = [
         lang: "fr",
         theme: "Thème",
         allCountries: "Tous les pays",
+        groups: ["Afrique", "Amériques", "Asie", "Europe", "Océanie", "Autres"],
         alt: "Une carte avec une région colorée en vert",
         correct: (country: string) => `${country}, bravo !`,
         incorrect: (guess: string, country: string) => `${guess} ? Non, ${country} !`,
@@ -211,7 +219,7 @@ const translations = [
     },
 ] as const;
 
-for (const {locale, lang, theme, allCountries, alt, correct, incorrect, score, again} of translations) {
+for (const {locale, lang, theme, allCountries, groups, alt, correct, incorrect, score, again} of translations) {
     test.describe(locale, () => {
         test.use({locale});
 
@@ -223,6 +231,8 @@ for (const {locale, lang, theme, allCountries, alt, correct, incorrect, score, a
             const picker = page.getByRole("combobox", {name: theme});
             await expect(picker.locator("option").first()).toHaveText(`${allCountries} (${countries.length})`);
             await expect(picker.locator("option[value=Africa]")).toContainText(tagNames.Africa[lang]);
+            expect(await picker.locator("optgroup").evaluateAll(all => all.map(it => (it as HTMLOptGroupElement).label)))
+                .toEqual(groups);
 
             const country = translate(await currentCountry(page));
             await options(page).getByText(country, {exact: true}).click();
