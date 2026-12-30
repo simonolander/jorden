@@ -116,9 +116,6 @@ function ThemePicker({language, theme, onChange}: {
     onChange: (theme: string) => void
 }) {
     const text = messages[language]
-    const getThemes = (tags: string[]) => tags
-        .map(tag => ({tag, count: countryCountByTag.get(tag), name: getTagName(tag, language)}))
-        .sort((a, b) => a.name.localeCompare(b.name, language))
 
     return (
         <div className="theme-picker">
@@ -131,8 +128,10 @@ function ThemePicker({language, theme, onChange}: {
                 <option value="">{text.allCountries} ({countries.length})</option>
                 {themeGroups.map(group => (
                     <optgroup key={group.name} label={text.themeGroups[group.name]}>
-                        {[...getThemes(group.continents), ...getThemes(group.regions)].map(({tag, count, name}) => (
-                            <option key={tag} value={tag}>{name} ({count})</option>
+                        {group.tags.map(tag => (
+                            <option key={tag} value={tag}>
+                                {getTagName(tag, language)} ({countryCountByTag.get(tag)})
+                            </option>
                         ))}
                     </optgroup>
                 ))}

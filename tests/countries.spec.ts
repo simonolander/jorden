@@ -46,7 +46,7 @@ test("every license is described in the README", () => {
 
 test("every tag is in exactly one theme group", () => {
     const tags = [...new Set(countries.flatMap(it => it.tags))];
-    const grouped = themeGroups.flatMap(it => [...it.continents, ...it.regions]);
+    const grouped = themeGroups.flatMap(it => it.tags);
     expect(grouped.sort()).toEqual(tags.sort());
 });
 

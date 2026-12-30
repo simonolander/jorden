@@ -1,6 +1,7 @@
 import {expect, type Page, test} from "@playwright/test";
 import countries from "../src/app/countries.json";
 import {tagNames} from "../src/app/i18n";
+import {themeGroups} from "../src/app/themes";
 
 const nameBySvg = new Map(countries.map(it => [it.svg, it.name]));
 
@@ -187,9 +188,8 @@ test("the themes are grouped by continent with their number of countries", async
     const groups = themePicker(page).locator("optgroup");
     expect(await groups.evaluateAll(all => all.map(it => (it as HTMLOptGroupElement).label)))
         .toEqual(["Africa", "Americas", "Asia", "Europe", "Oceania", "Other"]);
-    // Continents first, then regions, both in alphabetical order
-    const americas = await groups.nth(1).locator("option").evaluateAll(all => all.map(it => (it as HTMLOptionElement).value));
-    expect(americas).toEqual(["North America", "South America", "Caribbean", "Central America"]);
+    const values = await themePicker(page).locator("optgroup option").evaluateAll(all => all.map(it => (it as HTMLOptionElement).value));
+    expect(values).toEqual(themeGroups.flatMap(it => it.tags));
 });
 
 const translations = [
