@@ -3,6 +3,7 @@
 import buildInfo from "./build.json"
 import countries from "./countries.json"
 import {type Language, messages, tagNames, useLanguage} from "./i18n"
+import {themeGroups} from "./themes"
 import {useEffect, useState} from "react";
 
 const buildDate = new Date(buildInfo.buildTime).toLocaleDateString("sv-SE")
@@ -115,8 +116,8 @@ function ThemePicker({language, theme, onChange}: {
     onChange: (theme: string) => void
 }) {
     const text = messages[language]
-    const themes = [...countryCountByTag]
-        .map(([tag, count]) => ({tag, count, name: getTagName(tag, language)}))
+    const getThemes = (tags: string[]) => tags
+        .map(tag => ({tag, count: countryCountByTag.get(tag), name: getTagName(tag, language)}))
         .sort((a, b) => a.name.localeCompare(b.name, language))
 
     return (
@@ -128,8 +129,12 @@ function ThemePicker({language, theme, onChange}: {
                 onChange={event => onChange(event.target.value)}
             >
                 <option value="">{text.allCountries} ({countries.length})</option>
-                {themes.map(({tag, count, name}) => (
-                    <option key={tag} value={tag}>{name} ({count})</option>
+                {themeGroups.map(group => (
+                    <optgroup key={group.name} label={text.themeGroups[group.name]}>
+                        {[...getThemes(group.continents), ...getThemes(group.regions)].map(({tag, count, name}) => (
+                            <option key={tag} value={tag}>{name} ({count})</option>
+                        ))}
+                    </optgroup>
                 ))}
             </select>
             <span className="theme-label" aria-hidden="true">

@@ -1,4 +1,5 @@
 import {type ReactNode, useSyncExternalStore} from "react";
+import type {ThemeGroupName} from "./themes"
 
 export type Language = "en" | "sv" | "fr"
 
@@ -7,6 +8,7 @@ interface Messages {
     sourceCode: string
     theme: string
     allCountries: string
+    themeGroups: Record<ThemeGroupName, string>
     correct: (country: ReactNode) => ReactNode
     incorrect: (answer: ReactNode, country: ReactNode) => ReactNode
     playAgain: string
@@ -22,6 +24,14 @@ export const messages: Record<Language, Messages> = {
         sourceCode: "Source code",
         theme: "Theme",
         allCountries: "All countries",
+        themeGroups: {
+            africa: "Africa",
+            americas: "Americas",
+            asia: "Asia",
+            europe: "Europe",
+            oceania: "Oceania",
+            other: "Other",
+        },
         correct: country => <>{country}, nice!</>,
         incorrect: (answer, country) => <>Not {answer}, but {country}!</>,
         playAgain: "Again!",
@@ -33,6 +43,14 @@ export const messages: Record<Language, Messages> = {
         sourceCode: "Källkod",
         theme: "Tema",
         allCountries: "Alla länder",
+        themeGroups: {
+            africa: "Afrika",
+            americas: "Amerika",
+            asia: "Asien",
+            europe: "Europa",
+            oceania: "Oceanien",
+            other: "Övrigt",
+        },
         correct: country => <>{country}, snyggt!</>,
         incorrect: (answer, country) => <>Inte {answer}, utan {country}!</>,
         playAgain: "Igen!",
@@ -44,6 +62,14 @@ export const messages: Record<Language, Messages> = {
         sourceCode: "Code source",
         theme: "Thème",
         allCountries: "Tous les pays",
+        themeGroups: {
+            africa: "Afrique",
+            americas: "Amériques",
+            asia: "Asie",
+            europe: "Europe",
+            oceania: "Océanie",
+            other: "Autres",
+        },
         correct: country => <>{country}, bravo{"\u00a0"}!</>,
         incorrect: (answer, country) => <>{answer}{"\u00a0"}? Non, {country}{"\u00a0"}!</>,
         playAgain: "Encore\u00a0!",

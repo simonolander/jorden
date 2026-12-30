@@ -3,6 +3,7 @@ import {readdirSync, readFileSync} from "node:fs";
 import {join} from "node:path";
 import countries from "../src/app/countries.json";
 import {tagNames} from "../src/app/i18n";
+import {themeGroups} from "../src/app/themes";
 
 const duplicates = (values: string[]) => values.filter((value, index) => values.indexOf(value) !== index);
 
@@ -41,6 +42,12 @@ test("every license is described in the README", () => {
     const readme = readFileSync(join(__dirname, "..", "README.md"), "utf8");
     const licenses = new Set(countries.map(it => it.license));
     expect([...licenses].filter(it => !readme.includes(`| ${it} |`))).toEqual([]);
+});
+
+test("every tag is in exactly one theme group", () => {
+    const tags = [...new Set(countries.flatMap(it => it.tags))];
+    const grouped = themeGroups.flatMap(it => [...it.continents, ...it.regions]);
+    expect(grouped.sort()).toEqual(tags.sort());
 });
 
 test("every tag has enough countries to choose options from", () => {
